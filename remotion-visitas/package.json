@@ -1,0 +1,28 @@
+{
+  "name": "remotion-visitas",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "remotion studio",
+    "render": "remotion render VisitasVideo out/visitas.mp4",
+    "render:jc": "remotion render JCMarcaPersonal out/jc-marca-personal.mp4",
+    "render:crece": "remotion render SistemaCreceVideo out/sistema-crece.mp4",
+    "render:crecepelo": "remotion render CrecePeloVideo out/crece-pelo-final.mp4 --concurrency=4",
+    "build": "remotion render VisitasVideo out/visitas.mp4",
+    "render:radar": "remotion render RadarLoginVideo out/radar-login.mp4 --concurrency=4",
+    "render:lina-login": "remotion render LinaLoginVideo out/lina-login.mp4 --concurrency=4",
+    "render:vsl": "remotion render VslVentaVideo out/vsl-venta-final.mp4 --concurrency=4 --crf=18"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.477",
+    "@remotion/google-fonts": "4.0.477",
+    "@remotion/media": "4.0.477",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "remotion": "4.0.477"
+  },
+  "devDependencies": {
+    "@types/react": "19.0.0",
+    "typescript": "5.7.2"
+  }
+}

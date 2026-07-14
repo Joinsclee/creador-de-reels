@@ -1,0 +1,12 @@
+{
+ "fecha": "2026-07-08",
+ "slug": "modelo-correcto-bloque",
+ "modo": "BLOQUE",
+ "historia": "Con GPT-5.6 público, el modelo más caro ya no es el mejor para todo: en Terminal-Bench 2.1, Luna ($1) 84,3% supera a Terra ($2,50) 82,5%; Sol cuesta 5× más que Luna por 4,5 puntos. Guía de decisión de modelos.",
+ "fuente": "https://www.datacamp.com/blog/gpt-5-6-sol-luna-terra",
+ "keyword_cta": "MODELOS",
+ "slides": 8,
+ "tipo_contenido": "hot take / contrarian / decisión",
+ "modo_justificacion": "Hot take/contrarian mapea exclusivamente a BLOQUE; las cards de comparación con sombra dura (barato vs caro) y el sticker de serie le quedan naturales al ángulo de precio-vs-rendimiento.",
+ "notas": "Ángulo distinto al carrusel SEÑAL del mismo evento: aquí es decisión/contrarian de precio, no la noticia. Keyword propia (MODELOS) distinta de SOL."
+}

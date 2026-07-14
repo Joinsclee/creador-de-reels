@@ -1,0 +1,20 @@
+Todos los meses pagas por usar IA. Y casi nadie sabe que en 2026 ya puedes correr modelos de frontera GRATIS, dentro de tu propia computadora.
+
+No es un truco ni un modelo de juguete:
+
+→ GLM-5.2 (licencia MIT) es hoy el modelo abierto #1 del índice de Artificial Analysis: 62.1 en SWE-bench Pro y ventana de 1M de tokens. Descargable.
+→ Qwen 3 (Apache 2.0), Gemma 3, Phi-4… con licencias que te dejan usarlos en tu negocio sin pagar regalías.
+→ Con Ollama corren en tu máquina: una laptop de 8 GB ya mueve un modelo útil; una RTX 4090 (16 GB) mueve Gemma 3 27B.
+
+Ventaja real: privacidad total, cero costo por uso y funciona sin internet. La nube sigue ganando en el tope de razonamiento más pesado — así que elige por tarea, no por moda.
+
+Te preparé la guía completa (instalar Ollama + qué modelo según tu RAM/GPU + los comandos exactos, paso a paso).
+
+Comenta LOCAL y te la envío al DM.
+
+Guárdalo para cuando te sientes a montarlo. 🔧
+
+—
+Cifras: fuentes en el primer comentario. No publicamos nada sin fuente.
+
+#InteligenciaArtificial #IALocal #Ollama #OpenSource #Automatizaciones #Productividad #AgentesIA #LLM #IAparaEmprendedores #Privacidad

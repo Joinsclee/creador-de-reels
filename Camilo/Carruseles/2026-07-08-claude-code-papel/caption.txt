@@ -1,0 +1,17 @@
+Todos hablan de Claude Code… pero casi nadie te dice cómo empezar HOY.
+
+Claude Code es el agente de programación en terminal de Anthropic. En "The Making of Claude Code" (6 jul 2026) cuentan cómo pasó de ser una herramienta interna del equipo a convertirse en su producto insignia. La buena noticia: arrancar toma 3 pasos.
+
+1 · Instala: npm install -g @anthropic-ai/claude-code
+2 · Abre en tu proyecto: cd mi-proyecto && claude
+3 · Tu primer prompt: "explícame este código y mejóralo"
+
+Y listo: ya tienes un agente trabajando dentro de tu terminal.
+
+¿Quieres la guía completa paso a paso para instalarlo y lanzar tu primer agente sin trabarte?
+
+comenta CODE y te la mando al DM.
+
+Fuente: anthropic.com/features/making-of-claude-code
+
+#ClaudeCode #Anthropic #AgentesIA #Automatizacion #InteligenciaArtificial

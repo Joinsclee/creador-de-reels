@@ -1,0 +1,21 @@
+Durante semanas, el modelo más potente de OpenAI estuvo bajo llave.
+
+Esta semana se abrió la puerta: GPT-5.6 —Sol, Terra y Luna— salió al público. Y el mismo día llegó Grok 4.5. Por primera vez, los tres grandes laboratorios (OpenAI, xAI y Anthropic) tienen su mejor modelo abierto a la vez.
+
+Lo que casi nadie está mirando no es "cuál es más listo". Es la velocidad y el precio:
+
+• GPT-5.6 Sol corre en chips Cerebras hasta 750 tokens/seg (respuesta casi en tiempo real).
+• Puedes arrancar desde $1 por millón de tokens con Luna.
+• Sol para lo difícil, Terra para el día a día, Luna para volumen.
+
+La pregunta de 2026 ya no es cuál es el mejor. Es cuál resuelve TU tarea al menor costo.
+
+¿Quieres probarlo esta semana?
+
+Comenta SOL y te mando cómo empezar a usar GPT-5.6 en ChatGPT + el snippet exacto para llamarlo por API.
+
+—
+Guarda este carrusel para tenerlo a mano cuando montes tu próximo agente.
+Sígueme @camilo para lo último de IA, agentes y automatizaciones, sin humo.
+
+#InteligenciaArtificial #GPT5 #OpenAI #IAparaEmprendedores #AgentesIA #Automatizacion #ChatGPT #IAenEspañol #Claude #ProductividadConIA

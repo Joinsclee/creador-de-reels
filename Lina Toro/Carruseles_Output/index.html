@@ -1,0 +1,42 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><title>SAVIAS · Carruseles del evento</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Cormorant+SC:wght@600&family=Lora:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#F5EFE6;--paper:#FAF7F2;--sage:#9CAF88;--sage-deep:#7B8F6A;--gold:#B8943E;--ink:#1F1F1B;--ink-mute:#7A7A72;--line:#D4CBB8}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:var(--cream);font-family:'Lora',serif;color:var(--ink);padding:80px 60px}
+.head{text-align:center;margin-bottom:60px}
+.kick{font-family:'Cormorant SC',serif;text-transform:uppercase;letter-spacing:.3em;color:var(--sage-deep);font-size:18px}
+h1{font-family:'Cormorant Garamond',serif;font-weight:400;font-size:64px;margin:10px 0 6px}
+.sub{color:var(--ink-mute);font-size:20px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;max-width:1280px;margin:0 auto}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:10px;overflow:hidden;text-decoration:none;color:inherit;box-shadow:0 10px 30px rgba(0,0,0,.06);transition:transform .15s}
+.card:hover{transform:translateY(-4px)}
+.thumb{width:100%;aspect-ratio:4/5;background-size:cover;background-position:center;background-color:#2a2823}
+.meta{padding:22px 24px}
+.num{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--gold);font-size:22px}
+.title{font-family:'Cormorant Garamond',serif;font-size:30px;line-height:1.1;margin:4px 0 8px}
+.slides{font-family:'Cormorant SC',serif;text-transform:uppercase;letter-spacing:.18em;font-size:14px;color:var(--sage-deep)}
+.foot{text-align:center;margin-top:60px;color:var(--ink-mute);font-size:16px}
+.star{color:var(--gold)}
+</style></head><body>
+<div class="head"><div class="kick">✦ SAVIAS · Lina Toro</div><h1>Carruseles del evento</h1><div class="sub">9 carruseles · publicación día a día hasta el martes 23 de junio</div></div>
+<div class="grid" id="g"></div>
+<div class="foot"><span class="star">✦</span> Cada tarjeta abre el preview con todos los slides. Los PNG finales están en <b>carrusel-0N/png/</b></div>
+<script>
+const data=[
+["01","Mi primer jabón vendible","17 slides · manual de 3 recetas"],
+["02","Jelly Soaps profesionales","9 slides · receta paso a paso"],
+["03","5 errores en jabones de glicerina","9 slides · guía técnica"],
+["04","Cómo costear tus jabones","9 slides · precio real para vender"],
+["05","Jabón de arroz","10 slides · belleza asiática"],
+["06","Jabón de lavanda","10 slides · 3 sinergias de autor"],
+["07","Bases de glicerina","10 slides · cuál elegir según tu diseño"],
+["08","Avena, arroz o café","10 slides · exfoliantes corporales"],
+["09","Top 5 aceites esenciales","13 slides · aromas + 3 sinergias"]
+];
+document.getElementById('g').innerHTML=data.map(([n,t,s])=>`
+<a class="card" href="carrusel-${n}/html/index.html">
+ <div class="thumb" style="background-image:url('carrusel-${n}/png/slide_01.png')"></div>
+ <div class="meta"><div class="num">Carrusel ${n}</div><div class="title">${t}</div><div class="slides">${s}</div></div>
+</a>`).join('');
+</script></body></html>

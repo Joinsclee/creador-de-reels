@@ -1,0 +1,542 @@
+# =============================================================================
+# SAVIAS — Atomic Ideas
+# Pillar: "Cacao, miel o avena, ¿cuál necesita tu piel?"
+# =============================================================================
+
+metadata:
+  brand_slug: savias
+  brand_name: SAVIAS
+  voice_profile_version: 1
+  pillar_video:
+    title: "Cacao, miel o avena, ¿cuál necesita tu piel?"
+    youtube_url: "https://www.youtube.com/watch?v=bHEYO6C_owQ"
+    youtube_id: "bHEYO6C_owQ"
+    duration_minutes: 15
+    transcript_word_count: 1980
+    transcript_language: es-LATAM
+    recorded_at: 2026-05-07
+  extraction:
+    extracted_at: 2026-05-07
+    extracted_by_skill_version: 1
+    total_candidates_considered: 24
+    total_ideas_delivered: 17
+    filtered_out_for_tabu: 0
+    filtered_out_for_redundancy: 5
+    filtered_out_for_genericity: 2
+  angle_distribution:
+    dolor: 3
+    noticia: 2
+    premio: 4
+    autoridad: 6
+    transformacion: 2
+  flags:
+    - transcript_heavily_tutorial
+    - low_hot_take_density
+    - low_personal_story_density
+    - cta_block_at_end_repurposable_as_separate_idea
+  source_quality_notes: |
+    Este pilar es 90% tutorial técnico paso a paso (selección de
+    ingredientes, método de baño maría, hidratación de aditivos,
+    enmoldado) y 10% cierre de venta. La mayor densidad de ideas
+    atómicas viene de Technique C (método/criterio técnico) y
+    Technique G (claims numerados: temperaturas, hidratación, %).
+    Casi cero hot takes y cero historias ancla — Lina mantuvo
+    foco didáctico. El cierre del video sí contiene la tesis
+    fuerte: "esto no es solo seguir haciendo jabones, es entender
+    lo que estás haciendo" — que es Technique F (counter-intuitive)
+    de alta calidad.
+    Recomendación al founder: en próximos pilares, intercalar 1-2
+    historias ancla en mitad del tutorial para subir densidad de
+    ideas atómicas extraíbles para Reels emocionales.
+
+# =============================================================================
+# IDEAS
+# =============================================================================
+ideas:
+  - id: idea_01
+    idea_text: |
+      Lo importante de un tutorial de jabón no es la receta — es
+      aprender a leer el ingrediente. Cuando una formuladora entiende
+      qué tipo de piel necesita cacao, qué tipo necesita miel y qué
+      tipo necesita avena, deja de copiar y empieza a diseñar para
+      una persona específica.
+    angle_primary: autoridad
+    angle_secondary: transformacion
+    format_fit: [reel_premio, carrusel, email, ig_post]
+    pillar_video_quote: "Y lo importante aquí no son las recetas, es que al final del video tú aprendas a identificar el ingrediente perfecto para el tipo de piel para la que estás formulando."
+    pillar_video_timestamp: "00:26"
+    voice_anchors_used:
+      - signature_phrase_no_copiamos_aprendemos_formular
+      - hot_take_aprender_inci_no_es_formular
+      - methodology_eva
+    specificity_score: 0.65
+    controversy_score: 0.6
+    novelty_score: 0.8
+    composite_priority: 0.70
+    priority_tier: top
+    notes: |
+      Tesis central del video. Ideal para Viernes Premio o como
+      caption maestra del Reel principal extraído del pilar. El reframe
+      "ingrediente para una piel específica, no receta para todos"
+      destruye la lógica de "te entrego una receta" del enemigo.
+
+  - id: idea_02
+    idea_text: |
+      Existen tres pieles que necesitan tres ingredientes distintos:
+      cacao y café para piel apagada que necesita renovación celular,
+      miel y leche para piel seca que necesita la bomba hidratante,
+      avena y leche para piel sensible o de los más chiquis que
+      necesita efecto calmante.
+    angle_primary: autoridad
+    angle_secondary: premio
+    format_fit: [carrusel, reel_premio, ig_post, youtube_short]
+    pillar_video_quote: "Vamos a empezar por un jabón de cacao y café que nos va a dar antioxidantes... Después vamos a hacer un jabón de miel y leche que va a ser la bomba hidratante... finalizando con avena y leche que va a ser espectacular, con efecto calmante."
+    pillar_video_timestamp: "00:00"
+    voice_anchors_used:
+      - methodology_eva
+      - preferred_word_criterio
+    specificity_score: 0.85
+    controversy_score: 0.2
+    novelty_score: 0.65
+    composite_priority: 0.64
+    priority_tier: standard
+    notes: |
+      Carrusel directo de 4-6 slides: slide 1 hook con las 3 pieles,
+      slides 2-4 una piel por slide con su ingrediente, slide 5
+      decisión, slide 6 CTA Skool. Material evergreen para guardar y
+      republicar en Q3.
+
+  - id: idea_03
+    idea_text: |
+      La temperatura del baño maría tiene un rango ideal estrecho:
+      60-65 °C para fundir bien, sin pasar nunca de 70-75 °C, porque
+      sobrecocinar la base destruye la consistencia del jabón. La
+      mayoría de tutoriales no te dice esa cifra y por eso tu lote
+      sale opaco o quebradizo.
+    angle_primary: autoridad
+    angle_secondary: dolor
+    format_fit: [reel_dolor, reel_premio, carrusel, hilo_técnico]
+    pillar_video_quote: "una temperatura de fundido ideal para nuestro jabón, que será alrededor de 60 a 65ºC, tratando de no pasarnos nunca de los 70 a 75ºC para no sobrecoinar nuestro jabón."
+    pillar_video_timestamp: "01:47"
+    voice_anchors_used:
+      - hot_take_aprender_inci_no_es_formular
+      - methodology_eva
+      - preferred_word_criterio
+    specificity_score: 0.9
+    controversy_score: 0.5
+    novelty_score: 0.75
+    composite_priority: 0.76
+    priority_tier: top
+    notes: |
+      Reel de 30s ideal para Lunes Dolor. Hook tipo "si tu jabón sale
+      opaco, no es la receta — es que pasaste de 70 grados sin
+      saberlo". Cierre con CTA palabra clave (TEMPERATURA o JABÓN).
+      Cifra concreta + ataque al sistema "los tutoriales no te lo
+      dicen" = combo SAVIAS perfecto.
+
+  - id: idea_04
+    idea_text: |
+      Hidratar el cacao en alcohol o agua antes de añadirlo a la base
+      es la diferencia entre un jabón con manchas de "peloticas" y
+      una pieza limpia. La mayoría de jaboneras pierde su primer lote
+      de cacao por saltarse este paso de tres segundos.
+    angle_primary: dolor
+    angle_secondary: autoridad
+    format_fit: [reel_dolor, ig_post, hilo_técnico]
+    pillar_video_quote: "porque si no se te van a hacer pequeñas aglomeraciones de cacao y se van a ver como peloticas dentro del jabón y no queremos eso."
+    pillar_video_timestamp: "02:21"
+    voice_anchors_used:
+      - methodology_eva
+      - preferred_word_criterio
+      - signature_phrase_yo_ya_lo_cometi
+    specificity_score: 0.75
+    controversy_score: 0.35
+    novelty_score: 0.7
+    composite_priority: 0.65
+    priority_tier: standard
+    notes: |
+      Reel "error común que arruina tu lote de cacao". Funciona como
+      gancho de "yo ya cometí ese error por ti" — patrón signature de
+      Lina. Buena para Miércoles Noticia formato "el detalle que la
+      diferencia".
+
+  - id: idea_05
+    idea_text: |
+      Si añades miel a tu jabón de glicerina sin contrarrestar el
+      ablandamiento, tu barra pierde dureza. La solución no es usar
+      menos miel — es hidratar la leche con lactato, que devuelve
+      firmeza mientras suma hidratación. Es un truco de formuladora,
+      no de copiadora.
+    angle_primary: autoridad
+    angle_secondary: premio
+    format_fit: [reel_premio, carrusel, hilo_técnico, email]
+    pillar_video_quote: "los aditivos azucarados tienden a ablandar las bases. Entonces la leche... la vamos a hidratar con lactato. El lactato no solo le va a dar también ese extra de hidratación... sino que nos va a ayudar a contrarrestar el efecto de la miel para que tu barra no pierda propiedades de dureza."
+    pillar_video_timestamp: "06:33"
+    voice_anchors_used:
+      - hot_take_no_todas_pueden_ser_formuladoras
+      - methodology_eva
+      - preferred_word_formuladora
+    specificity_score: 0.85
+    controversy_score: 0.45
+    novelty_score: 0.85
+    composite_priority: 0.77
+    priority_tier: top
+    notes: |
+      Idea-firma. El reframe "no es usar menos, es contrarrestar" es
+      exactamente la pedagogía SAVIAS: criterio sobre receta. Reel de
+      45s con demostración + frase de cierre "esto es lo que separa
+      a una formuladora de una copiadora". CTA: "comenta MIEL para
+      el cálculo de lactato".
+
+  - id: idea_06
+    idea_text: |
+      La avena es de los pocos ingredientes que NO se hidrata antes
+      de añadirla, porque tiene mucílagos que en contacto con agua se
+      vuelven un gel babosito imposible de integrar. Saber qué se
+      hidrata y qué no es la diferencia entre seguir un paso ciego y
+      decidir con criterio.
+    angle_primary: autoridad
+    angle_secondary: dolor
+    format_fit: [carrusel, reel_premio, hilo_técnico]
+    pillar_video_quote: "La avena es un cereal, no necesitamos hidratarla. La avena tiene mucílagos. Si la hidratáramos se nos volvería como un gel babosito que no va a ser tan fácil integrarlo."
+    pillar_video_timestamp: "10:28"
+    voice_anchors_used:
+      - methodology_eva
+      - preferred_word_criterio
+      - hot_take_aprender_inci_no_es_formular
+    specificity_score: 0.8
+    controversy_score: 0.3
+    novelty_score: 0.75
+    composite_priority: 0.68
+    priority_tier: standard
+    notes: |
+      Carrusel "ingredientes que SÍ y que NO se hidratan antes de
+      añadir". Idea reproducible: la lista puede convertirse en
+      tabla descargable como lead magnet. Conecta directo con el
+      enemigo (recetas que no explican el porqué).
+
+  - id: idea_07
+    idea_text: |
+      Los jabones de glicerina son higroscópicos: absorben humedad
+      del ambiente y empiezan a "sudar" si no los proteges con
+      plástico vinipel. Saber esto es lo que separa a la jabonera
+      que vende un producto profesional de la que vende uno que se
+      arruina en el camino al cliente.
+    angle_primary: autoridad
+    angle_secondary: premio
+    format_fit: [reel_premio, carrusel, ig_post, hilo_técnico]
+    pillar_video_quote: "los jabones de glicerina al tener un alto contenido de glicerina son higroscópicos, es decir, absorben la humedad del ambiente y si no los protegemos van a empezar a sudar."
+    pillar_video_timestamp: "12:40"
+    voice_anchors_used:
+      - methodology_eva
+      - preferred_word_criterio
+      - signature_phrase_vender_con_confianza
+    specificity_score: 0.85
+    controversy_score: 0.3
+    novelty_score: 0.7
+    composite_priority: 0.68
+    priority_tier: standard
+    notes: |
+      Reel para Vendedora Local. Ángulo "tu cliente recibe un jabón
+      sudado, no vuelve". Conecta producto físico con reputación.
+      Buena puerta a contenido de costeo, etiquetado, packaging
+      (escalera al tier VIP).
+
+  - id: idea_08
+    idea_text: |
+      Una hidratación con agua destilada (no del grifo) no es un
+      capricho técnico: es lo que garantiza la estabilidad de tu
+      jabón. El agua del grifo trae minerales que reaccionan con la
+      base y comprometen el lote. Sí o sí debe ser destilada.
+    angle_primary: autoridad
+    angle_secondary: dolor
+    format_fit: [reel_dolor, ig_post, hilo_técnico]
+    pillar_video_quote: "voy a añadir agua destilada. Esto sí es muy importante, sí o sí debe ser agua destilada para garantizar la estabilidad de nuestro jabón."
+    pillar_video_timestamp: "09:20"
+    voice_anchors_used:
+      - methodology_eva
+      - preferred_word_criterio
+    specificity_score: 0.75
+    controversy_score: 0.4
+    novelty_score: 0.65
+    composite_priority: 0.64
+    priority_tier: standard
+    notes: |
+      Reel "el error que destruye tu lote y nadie te dice". Hook:
+      "si usas agua del grifo en tus jabones, esto te va a doler".
+      Útil para top funnel de avatar Pilar Emprendedora (miedo a
+      perder dinero en insumos).
+
+  - id: idea_09
+    idea_text: |
+      El cacao no es decorativo: es funcional. Aporta antioxidantes
+      y lípidos que protegen la piel mientras limpian con suavidad.
+      Cuando la jabonera entiende para qué hace cada cosa, deja de
+      añadir ingredientes "porque salen bonitos en redes" y empieza
+      a formular con propósito.
+    angle_primary: autoridad
+    angle_secondary: transformacion
+    format_fit: [carrusel, reel_premio, email]
+    pillar_video_quote: "El cacao lo vamos a poner porque tiene muchos antioxidantes y tiene lípidos que son muy buenos para proteger la piel, así que nos van a ayudar a dar una limpieza mucho más suave gracias a la grasita."
+    pillar_video_timestamp: "03:40"
+    voice_anchors_used:
+      - hot_take_aprender_inci_no_es_formular
+      - preferred_word_proposito
+      - methodology_eva
+    specificity_score: 0.7
+    controversy_score: 0.5
+    novelty_score: 0.7
+    composite_priority: 0.66
+    priority_tier: standard
+    notes: |
+      Idea conecta con el tabú "ingredientes para la foto, no para la
+      piel". Carrusel "deja de añadir ingredientes porque son
+      bonitos" — alineado con el ataque al sistema de la receta
+      copiada vía estética sin función.
+
+  - id: idea_10
+    idea_text: |
+      Un jabón corporal no es un jabón facial. La piel del rostro
+      tiene un pH distinto y necesita limpiadores formulados para
+      esa zona. Vender o usar el mismo producto para todo el cuerpo
+      es de las equivocaciones más frecuentes que arruinan
+      reputaciones de marca artesanal.
+    angle_primary: autoridad
+    angle_secondary: dolor
+    format_fit: [reel_dolor, carrusel, hilo_técnico]
+    pillar_video_quote: "Recuerda que estos jabones son de uso corporal. En el rostro vamos a utilizar otro tipo de limpiadores más adecuados para la piel y el pH de nuestro rostro."
+    pillar_video_timestamp: "04:31"
+    voice_anchors_used:
+      - methodology_eva
+      - preferred_word_criterio
+      - signature_phrase_vender_con_confianza
+    specificity_score: 0.7
+    controversy_score: 0.55
+    novelty_score: 0.7
+    composite_priority: 0.65
+    priority_tier: standard
+    notes: |
+      Reframe poderoso para Mamá Dermosalud y Expansora de Marca.
+      Apertura potencial: "si vendes el mismo jabón para cuerpo y
+      cara, le estás haciendo daño a tu cliente y a tu marca". Reel
+      de Lunes Dolor.
+
+  - id: idea_11
+    idea_text: |
+      La fragancia y el color son opcionales y a gusto personal —
+      pero la combinación de ingredientes activos no. Lo que decora
+      el jabón es elección estética; lo que define para qué piel
+      sirve es decisión técnica. Confundir esos dos planos es lo que
+      hace que tu jabón sea bonito pero no sirva.
+    angle_primary: autoridad
+    angle_secondary: noticia
+    format_fit: [carrusel, reel_premio, ig_post]
+    pillar_video_quote: "la fragancia como los colores es completamente opcional y a gusto tuyo."
+    pillar_video_timestamp: "05:04"
+    voice_anchors_used:
+      - hot_take_aprender_inci_no_es_formular
+      - preferred_word_criterio
+      - personal_metaphor_criterio_diferencia_cocinera_formuladora
+    specificity_score: 0.55
+    controversy_score: 0.6
+    novelty_score: 0.85
+    composite_priority: 0.69
+    priority_tier: standard
+    notes: |
+      Reframe potente: separación entre estético y funcional. Conecta
+      con el ataque a "jabones bonitos para Instagram pero sin
+      criterio". Buen carrusel de identidad de marca SAVIAS.
+
+  - id: idea_12
+    idea_text: |
+      La combinación miel + leche es la fórmula que en jabonería
+      hace de "secreto de Cleopatra" para piel seca: la leche aporta
+      proteínas que nutren, la miel aporta humectación profunda. La
+      cultura ancestral ya sabía lo que hoy la cosmética artesanal
+      con criterio puede entregar en una barra.
+    angle_primary: noticia
+    angle_secondary: premio
+    format_fit: [reel_premio, ig_post, carrusel, email]
+    pillar_video_quote: "Chicas, esto es el secreto de Cleopatra para esa piel tan absolutamente nutrida y espectacular."
+    pillar_video_timestamp: "08:22"
+    voice_anchors_used:
+      - signature_phrase_chicas
+      - preferred_word_artesanal
+    specificity_score: 0.6
+    controversy_score: 0.15
+    novelty_score: 0.75
+    composite_priority: 0.57
+    priority_tier: standard
+    notes: |
+      Idea con anchor cultural (Cleopatra) que da memorabilidad.
+      Buena para storytelling en Reel de Viernes Premio. Ángulo
+      "lo ancestral validado con criterio moderno" puede funcionar
+      como serie.
+
+  - id: idea_13
+    idea_text: |
+      La avena tiene un secreto que la convierte en el mejor
+      ingrediente para piel sensible y para los más chiquis de la
+      casa: combina exfoliación suave con propiedades calmantes en
+      el mismo cereal. Por eso es un ingrediente "multipropósito"
+      que toda formuladora debería dominar.
+    angle_primary: premio
+    angle_secondary: autoridad
+    format_fit: [reel_premio, carrusel, email, ig_post]
+    pillar_video_quote: "La avena es uno de esos ingredientes ideales para múltiples propósitos. En este caso lo estamos haciendo con propiedades calmantes para pieles sensibles o los más chiquis de la casa."
+    pillar_video_timestamp: "10:46"
+    voice_anchors_used:
+      - methodology_eva
+      - preferred_word_formuladora
+    specificity_score: 0.7
+    controversy_score: 0.15
+    novelty_score: 0.55
+    composite_priority: 0.51
+    priority_tier: standard
+    notes: |
+      Idea evergreen, perfecta para Mamá Dermosalud (hijo con piel
+      sensible). Reel formato "el ingrediente que toda mamá debería
+      tener en casa". CTA: comenta AVENA.
+
+  - id: idea_14
+    idea_text: |
+      Si llegaste hasta el final del video, esto ya no es solo un
+      hobby para ti — es algo más serio. SAVIAS no enseña recetas:
+      enseña el Método EVA (entender, verificar, aplicar) para que
+      dejes de copiar de internet y formules con criterio propio.
+    angle_primary: transformacion
+    angle_secondary: autoridad
+    format_fit: [cta_youtube, email_secuencia, sales_page]
+    pillar_video_quote: "Si llegaste hasta acá es porque esto no es solo un hobby para ti, sino porque quieres construir algo grande. Y en sabias tenemos el método Eva, entender, verificar y aplicar para que dejes de seguir recetas de internet y empieces a formular tus propios jabones con criterio."
+    pillar_video_timestamp: "14:25"
+    voice_anchors_used:
+      - signature_phrase_no_copiamos_aprendemos_formular
+      - methodology_eva
+      - signature_phrase_vender_con_confianza
+    specificity_score: 0.75
+    controversy_score: 0.4
+    novelty_score: 0.5
+    composite_priority: 0.58
+    priority_tier: standard
+    notes: |
+      CTA de cierre del pilar. Reusable casi verbatim como caption
+      de Reel pinned, sección hero de landing, primer email de
+      secuencia post-masterclass. Cuidar contexto: solo aplica
+      cuando quien lo lee/escucha YA consumió valor previo.
+
+  - id: idea_15
+    idea_text: |
+      Construir un negocio que dependa 100% de ti — y no de otra
+      persona — es lo opuesto a copiar recetas de otra. La
+      independencia técnica (saber por qué) es la única vía a la
+      independencia económica (vender con confianza). No hay atajo.
+    angle_primary: transformacion
+    angle_secondary: dolor
+    format_fit: [reel_premio, vsl_apertura, sales_page, email]
+    pillar_video_quote: "para que puedas vender con más confianza y crear un negocio que dependa 100% de ti y no de otra persona."
+    pillar_video_timestamp: "14:25"
+    voice_anchors_used:
+      - signature_phrase_vender_con_confianza
+      - hot_take_aprender_inci_no_es_formular
+      - preferred_word_independencia_identidad
+    specificity_score: 0.55
+    controversy_score: 0.5
+    novelty_score: 0.8
+    composite_priority: 0.64
+    priority_tier: standard
+    notes: |
+      Idea de tesis para VSL. Conecta independencia técnica con
+      independencia económica — uno de los reframes más potentes
+      del manifiesto SAVIAS. Buena para apertura de email de
+      lanzamiento o caption de Reel manifiesto.
+
+  - id: idea_16
+    idea_text: |
+      Esto no es solo seguir haciendo jabones — es entender lo que
+      estás haciendo. Y el día que entiendes, dejas de necesitar el
+      próximo tutorial. Pasas de consumidora de recetas a
+      formuladora con criterio.
+    angle_primary: autoridad
+    angle_secondary: transformacion
+    format_fit: [reel_premio, ig_post, manifest_caption, vsl_close]
+    pillar_video_quote: "esto no es solo seguir haciendo jabones, es entender lo que estás haciendo."
+    pillar_video_timestamp: "14:57"
+    voice_anchors_used:
+      - signature_phrase_no_copiamos_aprendemos_formular
+      - methodology_eva
+      - personal_metaphor_criterio_diferencia_cocinera_formuladora
+    specificity_score: 0.5
+    controversy_score: 0.55
+    novelty_score: 0.85
+    composite_priority: 0.65
+    priority_tier: standard
+    notes: |
+      Frase-tesis del pilar. Candidata a frase pinned en bio,
+      caption de carrusel manifiesto, slogan de campaña. Es la
+      formulación más limpia de la promesa SAVIAS en este video.
+      Mejor potencia cuando se acompaña de demostración técnica
+      previa (no aislada como afirmación).
+
+  - id: idea_17
+    idea_text: |
+      SAVIAS tiene tres rutas según el momento de la jabonera:
+      Standard ($19/mes) para empezar con guía, Premium ($27/mes)
+      para acompañamiento cercano, y VIP ($324/año) con sesiones
+      individuales con Lina para llevarlo a negocio. La elección no
+      es de precio — es de en qué punto del camino estás.
+    angle_primary: noticia
+    angle_secondary: autoridad
+    format_fit: [carrusel_planes, sales_page, email_decision, dm_response]
+    pillar_video_quote: "Tenemos tres rutas de acceso según el nivel en el que estés. Estándar desde $19 mensuales, premium desde $27 mensuales y VIP con sesiones individuales conmigo 324 al año."
+    pillar_video_timestamp: "14:57"
+    voice_anchors_used:
+      - signature_phrase_existen_muchos_caminos
+      - preferred_word_acompañamiento
+    specificity_score: 0.95
+    controversy_score: 0.1
+    novelty_score: 0.45
+    composite_priority: 0.59
+    priority_tier: standard
+    notes: |
+      Idea operacional pura — esquema de tiers. No para Reel
+      orgánico (genérica), pero ESENCIAL para carrusel de planes,
+      respuesta DM, secuencia de email post-masterclass, sección
+      pricing de landing. Reusable verbatim ajustando vocativo.
+
+# =============================================================================
+# RECOMMENDED PROCESSING ORDER (top 5)
+# =============================================================================
+recommended_processing_order:
+  - idea_05    # miel + lactato — más alta novelty (0.85), idea-firma de criterio
+  - idea_03    # temperatura 60-65°C — Reel Lunes Dolor con cifra dura
+  - idea_01    # tesis del video — caption maestra del Reel principal
+  - idea_16    # frase-tesis "esto no es solo hacer jabones, es entender"
+  - idea_06    # avena no se hidrata — diferenciador técnico claro
+
+# =============================================================================
+# NOTES FOR DOWNSTREAM SKILL (sfc-package-generator)
+# =============================================================================
+downstream_notes: |
+  Este pilar produjo 17 ideas atómicas con un perfil distinto al de
+  un video pilar emocional: predominio de autoridad técnica (6/17),
+  baja densidad de hot takes y sin historias ancla. La fortaleza
+  está en specificity (10 ideas con score ≥ 0.7) y en la tesis
+  central (idea_01 + idea_16) que opera como hilo conductor.
+
+  Recomendación de empaque semanal:
+  - Lunes Dolor: idea_03 (temperatura) o idea_10 (jabón corporal vs facial)
+  - Miércoles Noticia: idea_12 (secreto Cleopatra) o idea_17 (planes SAVIAS)
+  - Viernes Premio: idea_05 (miel + lactato) o idea_01 (tesis del pilar)
+
+  Las ideas 05, 06, 08 comparten el patrón "el detalle técnico que
+  la receta no te dice" — pueden ensamblarse como serie de 3 Reels
+  bajo el mismo paraguas narrativo sin saturar.
+
+  Las ideas 14, 15, 16, 17 son material de cierre/conversión — NO
+  empacarlas como Reels orgánicos top funnel. Son para email,
+  landing, VSL, DM response.
+
+  Para el próximo pilar: pedir a Lina que intercale 1 historia
+  ancla (alumna específica con primer lote, o anécdota personal)
+  durante el tutorial, para subir densidad de Technique B (specific
+  story) y Technique H (vulnerability) — hoy ambas son cero.

@@ -1,0 +1,31 @@
+const { build } = require('../_lib/savias');
+build({
+  dir: __dirname,
+  slides: [
+    { type: 'hero', img: 'hero.jpg', tag: 'Jabón cheesecake · Frutos rojos', size: 's-88', hook: `Esto no se come. <em>Es un jabón.</em>` },
+    { type: 'statement', variant: 'sage', tag: 'La verdad', title: `Y no, no necesitas ser química. <em>Ni un laboratorio.</em>`, size: 's-64',
+      body: 'Pero sí necesitas saber 5 cosas que casi nadie te explica.' },
+    { type: 'statement', tag: 'Decisión 01 · El color', title: `El color no es decoración, <span class="hl-gold">es química.</span>`, size: 's-60',
+      body: 'Hay un tipo de colorante que "camina" dentro del jabón y otro que se queda quieto. Si eliges mal, tu cheesecake de frutos rojos se vuelve un manchón café en una semana.' },
+    { type: 'photo', shape: 'rect', imgH: 460, img: 'postre_frutos.png', tag: 'Decisión 02 · Los frutos', rtitle: 'Los frutos van primero, y aparte.',
+      body: 'Las frambuesas y los arándanos se hacen en sus propios moldecitos antes de armar el cheesecake. El orden en que haces cada parte cambia el resultado más de lo que crees.' },
+    { type: 'statement', tag: 'Decisión 03 · El paso invisible', title: 'Lo que decide que tu jabón no se parta.', size: 's-60',
+      body: 'No es la base. No es el molde. Es algo muy pequeño que haces entre una capa y la siguiente. Si lo saltas, se despegan al primer uso.' },
+    { type: 'photo', shape: 'rect', imgH: 520, img: 'plated.jpg', tag: 'Decisión 04 · El toque realista', rtitle: 'El detalle que lo vuelve pastelería.',
+      body: 'Un toque sobre la galleta la hace parecer miga de verdad, y cómo acomodas los frutos lo cambia todo: tu jabón pasa de "bonito" a "no puedo creer que sea jabón".' },
+    { type: 'photo', shape: 'rect', imgH: 460, img: 'wrap.jpg', tag: 'Decisión 05 · Del jabón al producto', rtitle: 'Séllalo bien: tienes un producto.',
+      body: 'Una última capa protege los frutos para que duren en la ducha, y el empaque correcto hace que se venda casi solo. Aquí termina el jabón y empieza el negocio.' },
+    { type: 'numbered', tag: 'Las 5 decisiones', title: 'Lo que de verdad decide tu cheesecake', size: 's-52', items: [
+      { n: 1, body: 'El tipo de color (que no se mueva).' },
+      { n: 2, body: 'Hacer los frutos aparte y primero.' },
+      { n: 3, body: 'El paso invisible entre capas.' },
+      { n: 4, body: 'El toque que lo vuelve realista.' },
+      { n: 5, body: 'El sellado y el empaque.' } ],
+      note: 'El cómo exacto (los pesos, los tiempos y el truco de cada capa) es justo lo que hacemos juntas, paso a paso, en la Ruta.' },
+    { type: 'statement', tag: 'El dolor', title: 'Seguro ya lo intentaste.', size: 's-64',
+      body: 'Copiando una receta suelta de YouTube, o un PDF que alguien te pasó. Y las capas se te despegaron, o los colores terminaron en un café que no sabes ni qué es.',
+      close: 'No es falta de talento. Es que nadie te explicó el porqué de cada paso.' },
+    { type: 'cta', variant: 'sage', tag: '¿Lo quieres completo?', img: 'lina.png', pos: '50% 36%', keyword: 'RUTA', post: 'y te paso toda la info de la Ruta Jabonera.',
+      body: '¿Quieres el cómo completo, con método y acompañamiento? Crea tu negocio de jabonería artesanal desde casa, en 7 días, aunque empieces de cero.' },
+  ],
+});

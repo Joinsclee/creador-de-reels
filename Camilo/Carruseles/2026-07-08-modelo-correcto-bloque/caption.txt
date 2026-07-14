@@ -1,0 +1,21 @@
+Le pregunté a la gente cuánto paga por IA. Casi todos pagan de más.
+
+Con GPT-5.6 público, ya hay 13 modelos frontera abiertos: desde $0,44 hasta $50 por millón de tokens. Un menú enorme. Y casi nadie sabe pedir.
+
+El dato que le duele a más de uno:
+
+En Terminal-Bench 2.1, el modelo de OpenAI de $1 (Luna) sacó 84,3%. El de gama media, de $2,50 (Terra), sacó 82,5%. El barato le ganó al del doble de precio.
+
+Y Sol, el tope de gama, cuesta 5× más que Luna por salida ($30 vs $6). ¿La diferencia en el benchmark? 4,5 puntos.
+
+Moraleja de 2026: no necesitas el mejor modelo. Necesitas el correcto para cada tarea. Enrutar, no escalar.
+
+Te armé la tabla completa de decisión: qué modelo usar para cada cosa (barato, día a día, lo difícil, tiempo real), con precios y para qué brilla cada uno.
+
+Comenta MODELOS y te la mando al DM.
+
+—
+Guárdalo para tu próxima factura de IA.
+Sígueme @camilo: IA, agentes y automatizaciones sin humo.
+
+#InteligenciaArtificial #IAparaEmprendedores #GPT5 #OpenAI #Claude #AgentesIA #Automatizacion #ProductividadConIA #IAenEspañol #LLM

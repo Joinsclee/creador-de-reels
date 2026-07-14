@@ -1,0 +1,11 @@
+{
+  "fecha": "2026-07-08",
+  "slug": "ia-local-gratis-papel",
+  "modo": "PAPEL",
+  "historia": "La ola open-weight de 2026 (GLM-5.2 licencia MIT, 62.1 SWE-bench Pro, 1M tokens, #1 open-weight en Artificial Analysis; Qwen 3 Apache 2.0; Gemma 3; Phi-4) permite correr IA de frontera GRATIS y privada en tu propia maquina con Ollama. Angulo how-to: guia en 3 pasos (instala Ollama, elige modelo segun tu RAM/GPU, corre con un comando) + honestidad local vs nube.",
+  "fuente": "https://simonwillison.net/2026/jun/17/glm-52/",
+  "keyword_cta": "LOCAL",
+  "slides": 9,
+  "acento": "coral #C6552B (PAPEL)",
+  "mascota": "MILO mini-firma en slide 9 (CTA), senalando el keyword"
+}

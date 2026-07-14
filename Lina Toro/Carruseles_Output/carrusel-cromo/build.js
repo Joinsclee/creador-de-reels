@@ -1,0 +1,31 @@
+const { build } = require('../_lib/savias');
+build({
+  dir: __dirname,
+  slides: [
+    { type: 'hero', img: 'hero.jpg', tag: 'Jabón Susurro del Sol · Atardecer', size: 's-76', hook: `Hay un jabón que te cambia el ánimo <span class="hl-gold">en la ducha.</span>` },
+    { type: 'statement', variant: 'sage', tag: 'Cromoterapia', title: '¿Sabías que los colores cambian cómo te sientes?', size: 's-60',
+      body: 'Los de un atardecer calman. Eso lo metimos dentro de una barra.' },
+    { type: 'statement', tag: 'Decisión 01 · El color con intención', title: `El color no es estética, <span class="hl-gold">es estado de ánimo.</span>`, size: 's-58',
+      body: 'Elegir los tonos de un atardecer, y en qué orden los trabajas, cambia lo que la persona siente en la ducha. Hay un orden que no se puede saltar.' },
+    { type: 'statement', tag: 'Decisión 02 · La precisión', title: 'Aquí no se calcula a ojo.', size: 's-64',
+      body: 'Las capas inclinadas solo se ven armónicas si cada una pesa exactamente lo mismo. La precisión es la diferencia entre "se ve pro" y "se ve casero".' },
+    { type: 'photo', shape: 'rect', imgH: 460, img: 'cromo_molde.png', tag: 'Decisión 03 · La inclinación', rtitle: 'Las franjas en diagonal no salen mezclando.',
+      body: 'Salen de inclinar el molde de cierta forma mientras viertes. Sin esa inclinación, te queda un jabón de rayas planas y aburridas.' },
+    { type: 'photo', shape: 'rect', imgH: 520, img: 'bars.jpg', tag: 'Decisión 04 · El gradiente', rtitle: 'El degradado tiene un método.',
+      body: 'No es echar más color al azar. Hay una proporción exacta de cuánto subir el pigmento en cada capa, y un paso entre capas para que no se despeguen. Eso crea ese atardecer.' },
+    { type: 'photo', shape: 'rect', imgH: 460, img: 'bars2.jpg', tag: 'Decisión 05 · El acabado', rtitle: 'El acabado se nota en los bordes.',
+      body: 'Cómo cortas y cómo terminas los bordes es lo que hace que se vea de marca y no casero. Y nada se desperdicia: hasta los recortes tienen uso.' },
+    { type: 'numbered', tag: 'Las 5 decisiones', title: 'Lo que de verdad decide tu jabón atardecer', size: 's-52', items: [
+      { n: 1, body: 'Los colores y su orden.' },
+      { n: 2, body: 'Capas que pesan exactamente igual.' },
+      { n: 3, body: 'La inclinación del molde.' },
+      { n: 4, body: 'El método para subir el color sin que se despegue.' },
+      { n: 5, body: 'El corte y el acabado de los bordes.' } ],
+      note: 'El cómo exacto lo vemos paso a paso, contigo, dentro de la Ruta.' },
+    { type: 'statement', tag: 'El dolor', title: 'Seguro ya lo intentaste.', size: 's-64',
+      body: 'Copiando un video suelto o un PDF que alguien te pasó. Y te salió un bloque de color plano, o las capas se te despegaron al cortar.',
+      close: 'No es falta de talento. Es que nadie te explicó el porqué de cada paso.' },
+    { type: 'cta', variant: 'sage', tag: '¿Lo quieres completo?', img: 'lina.png', pos: '50% 36%', keyword: 'RUTA', post: 'y te paso toda la info de la Ruta Jabonera.',
+      body: '¿Quieres el cómo completo, con método y acompañamiento? Crea tu negocio de jabonería artesanal desde casa, en 7 días, aunque empieces de cero.' },
+  ],
+});

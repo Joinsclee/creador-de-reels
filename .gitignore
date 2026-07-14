@@ -1,0 +1,59 @@
+# === Dependencias y builds (regenerables) ===
+node_modules/
+.next/
+out/
+dist/
+build/
+.turbo/
+.vercel/
+*.tsbuildinfo
+
+# === Secretos (NUNCA subir) ===
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+rclone.conf
+*service-account*.json
+.claude/settings.local.json
+
+# === Worktrees de git (no portables) ===
+.claude/worktrees/
+
+# === Repos propios (se clonan aparte, ver README) ===
+# contentos = NARRI4 -> github.com/Joinsclee/narri4
+contentos/
+
+# === Videos y audio (pesados, no van al repo) ===
+*.mp4
+*.mov
+*.MOV
+*.avi
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.m4a
+
+# === Carruseles renderizados e imágenes (se re-generan desde el HTML) ===
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.gif
+
+# === Modelos ML (se re-descargan) ===
+*.bin
+models/
+
+# === Comprimidos y temporales ===
+*.zip
+*.tar.gz
+*.log
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+venv/

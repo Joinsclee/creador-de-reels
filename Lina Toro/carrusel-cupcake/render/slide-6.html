@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Cormorant+SC:wght@500;600;700&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap');
+:root{
+  --gold:#B8943E; --ink:#1F1F1B; --ink-soft:#4A4A45; --paper:#F5EFE6; --paper-deep:#EDE4D3;
+  --dark:#2A2823; --sage:#9CAF88; --sage-deep:#7B8F6A; --line:#D4CBB8;
+  --serif:'Cormorant Garamond',Georgia,serif; --sc:'Cormorant SC',Georgia,serif; --body:'Lora',Georgia,serif; --pad:96px;
+}
+*{margin:0;box-sizing:border-box;-webkit-font-smoothing:antialiased}
+html,body{background:#111}
+.slide{position:relative;width:1080px;height:1350px;overflow:hidden;background:var(--paper);color:var(--ink);font-family:var(--body)}
+.slide--deep{background:var(--paper-deep)}
+.slide--photo{background:var(--dark);color:var(--paper)}
+.hero{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1;filter:saturate(1.02) contrast(1.02)}
+.hero-fallback{position:absolute;inset:0;z-index:0;background:radial-gradient(120% 90% at 60% 30%,#3a352e 0%,var(--dark) 72%)}
+.scrim-b{position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(0deg,rgba(24,20,16,.95),rgba(24,20,16,.62) 40%,rgba(24,20,16,.20) 62%,transparent 80%)}
+.scrim-t{position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(180deg,rgba(24,20,16,.95),rgba(24,20,16,.74) 42%,rgba(24,20,16,.36) 60%,transparent 82%)}
+.scrim-l{position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(90deg,rgba(24,20,16,.96),rgba(24,20,16,.68) 44%,rgba(24,20,16,.22) 66%,transparent 84%)}
+.grain{position:absolute;inset:0;z-index:3;pointer-events:none;mix-blend-mode:multiply;opacity:.30;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>")}
+.content{position:relative;z-index:4;height:100%;padding:0 var(--pad);display:flex;flex-direction:column}
+.masthead{position:absolute;top:64px;left:var(--pad);right:var(--pad);z-index:5;display:flex;justify-content:space-between;align-items:center;font-family:var(--sc);font-weight:600;font-size:22px;letter-spacing:.22em;text-transform:uppercase;color:var(--sage-deep)}
+.slide--photo .masthead{color:var(--paper)} .masthead .c{position:absolute;left:50%;transform:translateX(-50%)}
+.eyebrow{display:flex;align-items:center;gap:26px;font-family:var(--sc);font-weight:600;font-size:26px;letter-spacing:.3em;text-transform:uppercase;color:var(--sage-deep)}
+.slide--photo .eyebrow{color:#d8c9a0} .eyebrow::after{content:"";flex:1;height:1.5px;background:var(--gold);opacity:.75}
+.s-xl{font-family:var(--serif);font-weight:500;font-size:180px;line-height:.92;letter-spacing:-.01em}
+.s-lg{font-family:var(--serif);font-weight:500;font-size:124px;line-height:.98}
+.s-md{font-family:var(--serif);font-weight:500;font-size:92px;line-height:1.02}
+.serif-i{font-style:italic} .gold{color:var(--gold)}
+.body{font-family:var(--body);font-weight:400;font-size:37px;line-height:1.44;max-width:82%;color:var(--ink-soft);margin-top:24px}
+.slide--photo .body{color:#efe6d4;max-width:80%} .body b{font-weight:600;color:var(--ink)} .slide--photo .body b{color:#fff}
+/* legibilidad sobre foto: sombra + dorado luminoso */
+.slide--photo .s-xl,.slide--photo .s-lg,.slide--photo .s-md,.slide--photo .body,.slide--photo .eyebrow{text-shadow:0 2px 28px rgba(16,12,8,.72),0 1px 3px rgba(16,12,8,.5)}
+.slide--photo .gold{color:#F1DA9C}
+.content.right{align-items:flex-end;text-align:right} .content.right .eyebrow{flex-direction:row-reverse}
+.content.right .eyebrow::after{background:linear-gradient(to left,var(--gold),transparent)} .content.right .body{max-width:68%;margin-left:auto}
+.leaf{display:inline-block;width:120px;height:2px;background:var(--gold);position:relative;margin:28px 0}
+.leaf::after{content:"\2767";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);color:var(--sage-deep);background:var(--paper);padding:0 14px;font-size:34px}
+.slide--deep .leaf::after{background:var(--paper-deep)}
+.hand{position:relative;display:inline-block}
+.hand::after{content:"";position:absolute;left:-1%;right:-3%;bottom:.03em;height:.10em;background:var(--gold);opacity:.85;-webkit-mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='18'><path d='M2 11 Q80 3 150 8 T298 6' stroke='black' stroke-width='7' fill='none' stroke-linecap='round'/></svg>") center/100% 100% no-repeat}
+.quote{font-family:var(--serif);font-style:italic;font-weight:500;font-size:78px;line-height:1.12;color:var(--ink)}
+.attr{font-family:var(--sc);font-weight:600;font-size:28px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-top:30px}
+.pagenum{position:absolute;bottom:60px;left:var(--pad);z-index:5;font-family:var(--sc);font-weight:600;font-size:22px;letter-spacing:.2em;color:var(--ink-soft)}
+.slide--photo .pagenum{color:var(--paper)}
+.c-over{font-family:var(--sc);font-weight:600;font-size:30px;letter-spacing:.24em;text-transform:uppercase;color:var(--sage-deep);margin-top:8px}
+.c-word{font-family:var(--serif);font-weight:600;font-size:186px;line-height:.9;letter-spacing:-.01em;color:var(--gold);margin-top:2px}
+.commentbox{display:inline-flex;align-items:center;gap:16px;background:#fff;border:1.5px solid var(--line);border-radius:60px;padding:20px 32px;margin-top:26px}
+.commentbox .dot{width:44px;height:44px;border-radius:50%;background:var(--sage)} .commentbox .txt{font-family:var(--body);font-size:30px;color:var(--ink-soft)}
+.commentbox .cur{width:3px;height:32px;background:var(--gold)}
+</style></head><body><section class="slide slide--photo"><div class="hero-fallback"></div><img class="hero" src="../assets/hero-06.png"><div class="scrim-l"></div><div class="grain"></div><header class="masthead"><span>SAVIAS</span><span class="c">LINA TORO</span><span>JABONERÍA</span></header><div class="content" style="justify-content:center"><div class="eyebrow" style="max-width:46%">NO SOLO BONITO</div><div class="s-md" style="margin-top:26px;max-width:58%">El cacao no es<br><span class="serif-i gold">solo color.</span></div><p class="body" style="max-width:58%">Nutre la piel. Y la avena calma la irritación.</p></div><div class="pagenum">06 — 09</div></section></body></html>

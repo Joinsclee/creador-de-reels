@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  launchd job: corre el agente diario de carruseles de Camilo cada mañana a las 7:00.
+  ACTIVAR:    cp este archivo a ~/Library/LaunchAgents/ y luego:
+              launchctl load ~/Library/LaunchAgents/com.camilo.carrusel-diario.plist
+  DESACTIVAR: launchctl unload ~/Library/LaunchAgents/com.camilo.carrusel-diario.plist
+  NOTA: corre 'claude -p' desatendido. Para que no se bloquee en permisos, deja pre-aprobadas
+  las herramientas necesarias en settings (allowedTools) o corre el agente en modo semi-atendido.
+-->
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.camilo.carrusel-diario</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/cristhian/Creador de Reels/Camilo/agente-diario/run-agente.sh</string>
+  </array>
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Hour</key><integer>7</integer>
+    <key>Minute</key><integer>0</integer>
+  </dict>
+  <key>StandardOutPath</key>
+  <string>/Users/cristhian/Creador de Reels/Camilo/agente-diario/logs/launchd-out.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/cristhian/Creador de Reels/Camilo/agente-diario/logs/launchd-err.log</string>
+  <key>RunAtLoad</key>
+  <false/>
+</dict>
+</plist>

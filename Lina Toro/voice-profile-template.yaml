@@ -1,0 +1,334 @@
+# Voice Profile — canonical schema v1
+# This is the structure the voice-profile-builder skill produces.
+# Field names in English (snake_case). Values in Spanish (LATAM register).
+# Save outputs to Project Knowledge as: {brand-slug}-voice-profile-v{N}.yaml
+ 
+# =============================================================================
+# METADATA OPERATIVA (always at top for quick scanning)
+# =============================================================================
+brand_slug: ovejas-voladoras           # kebab-case, used as ID across system
+brand_name: Ovejas Voladoras           # display name
+version: 1                              # increment on every iteration; never overwrite
+is_active: true                         # only one version active at a time
+created_at: 2026-05-07
+created_by: Cristhian (JoinsClee)
+last_updated: 2026-05-07
+language: es-LATAM                      # es-LATAM | es-ES | bilingual
+linguistic_analysis_source: |
+  Describe what corpus was analyzed (e.g., "12 reels publicados Q1-2026,
+  3 videos pilar transcritos, manifesto de marca v3"). If no corpus
+  analysis was done, write "manual_only — quantitative gaps exist".
+ 
+# =============================================================================
+# SECTION 1 — NÚCLEO DE IDENTIDAD
+# =============================================================================
+section_1_identity:
+  archetype:
+    primary: Sabia                      # Mark & Pearson framework
+    secondary: Cuidadora                # optional but recommended
+  mission: |
+    Una sola frase. Específica, no genérica. Menciona quién recibe la
+    transformación y qué cambia. Ejemplo: "Devolverle a la mujer latina
+    artesana su identidad como formuladora con criterio científico, no
+    como copiadora de recetas."
+  declared_enemy: |
+    Lo que la marca ataca. SIEMPRE un sistema, una práctica, una
+    cultura — NUNCA un grupo de personas. Ejemplo: "La cultura del
+    tutorial gratis y la receta copiada que produce accidentes en
+    cocinas reales."
+  audience: |
+    Un párrafo específico. Edad, género, geografía, momento vital,
+    nivel de consciencia, qué ya intentó, qué le impide avanzar.
+    Sin demografía vaga.
+  awareness_level: 2                    # Schwartz 1–5: 1=unaware, 5=most aware
+  what_brand_is_not:
+    - No es un canal de recetas
+    - No es una promesa de ingresos fáciles
+    - No es para quien busca el atajo
+ 
+# =============================================================================
+# SECTION 2 — POSICIONAMIENTO TONAL NN/G
+# Each slider 0–10. `default` = brand's resting state. `range` = how far
+# the brand can move on each axis without breaking identity.
+# =============================================================================
+section_2_tonal_positioning:
+  funny_to_serious:
+    default: 7                          # 0=very funny, 10=very serious
+    range: [5, 9]
+  formal_to_casual:
+    default: 3                          # 0=very formal, 10=very casual
+    range: [2, 6]
+  respectful_to_irreverent:
+    default: 4                          # 0=very respectful, 10=very irreverent
+    range: [3, 7]
+  enthusiastic_to_matter_of_fact:
+    default: 5
+    range: [3, 8]
+ 
+# =============================================================================
+# SECTION 3 — RANGO TONAL (4–6 modos)
+# This is the most important section. A brand isn't ONE voice — it's a
+# default + alternate modes for specific contexts. The downstream skills
+# (sfc-package-generator) select the right mode per piece.
+# =============================================================================
+section_3_tonal_modes:
+  - name: default
+    description: Voz base para contenido cotidiano
+    use_when: Posts diarios, captions, contenido educativo de bajo voltaje
+    nng_profile: { funny: 7, formal: 3, respectful: 4, enthusiastic: 5 }
+    examples:
+      - "Mira, te lo voy a decir como es: la jabonería sin ciencia es solo suerte."
+      - "Hoy te traigo algo que llevo años explicándole a mis alumnas."
+ 
+  - name: enseñanza
+    description: Modo didáctico, explicando método o concepto técnico
+    use_when: Reels educativos, carruseles de enseñanza, hilos técnicos
+    nng_profile: { funny: 5, formal: 4, respectful: 5, enthusiastic: 6 }
+    examples:
+      - "Vamos por partes. La saponificación pasa cuando..."
+ 
+  - name: ataque
+    description: Modo de hot take, llamando a la cultura/sistema enemigo
+    use_when: Posts de opinión fuerte, contenido contra la mediocridad del nicho
+    nng_profile: { funny: 6, formal: 2, respectful: 3, enthusiastic: 7 }
+    examples:
+      - "Otro 'curso' de jabonería de 9 dólares. Otra estafa con factura."
+ 
+  - name: vulnerabilidad
+    description: Stories personales, behind-the-scenes emocional
+    use_when: Aperturas emocionales, cuando se habla del propio camino
+    nng_profile: { funny: 7, formal: 3, respectful: 5, enthusiastic: 4 }
+    examples:
+      - "Hace tres años yo también lloraba viendo videos sin entender nada."
+ 
+  - name: celebración
+    description: Wins, testimonios, hitos
+    use_when: Anuncios de logros, casos de alumnas, milestones
+    nng_profile: { funny: 8, formal: 3, respectful: 5, enthusiastic: 9 }
+    examples:
+      - "Camila vendió su primer lote esta semana. Y no fue suerte."
+ 
+  - name: crisis
+    description: Comunicación de problemas, retracciones, temas sensibles
+    use_when: Cuando algo sale mal, cuando se aborda algo doloroso
+    nng_profile: { funny: 9, formal: 5, respectful: 7, enthusiastic: 3 }
+    examples:
+      - "Tengo que contarte algo. Y prefiero decirlo yo que esperar a que lo pregunten."
+ 
+# =============================================================================
+# SECTION 4 — VOCABULARIO Y LÉXICO
+# =============================================================================
+section_4_vocabulary:
+  signature_phrases:                    # 8–15 phrases the founder uses verbatim
+    - "Chao, chao 💚"
+    - "te lo voy a decir como es"
+    - "mira, lo que pasa es"
+    - "no es tu culpa, es del sistema que aprendiste"
+  preferred_words:                      # 15–25 words the founder reaches for
+    - formuladora                       # NOT "creadora"
+    - criterio                          # NOT "calidad"
+    - autoridad                         # NOT "experiencia"
+    - movimiento                        # NOT "comunidad" en algunos contextos
+    - identidad
+    - método
+    - intención
+  banned_words:                         # universal AI-slop + brand-specific
+    # universal AI tells (do not remove)
+    - profundizar
+    - adentrarse
+    - sumergirse
+    - aprovechar                        # cuando es metafórico
+    - apalancar
+    - empoderar
+    - potenciar
+    - fomentar
+    - abrazar                           # metafórico (abrazar el cambio)
+    - navegar                           # metafórico
+    - subrayar                          # sobreuso
+    - desbloquear
+    - impulsar
+    - catalizar
+    - forjar
+    - robusto
+    - holístico
+    - granular
+    - vital
+    - crucial
+    - innovador
+    - disruptivo
+    - vanguardista
+    # brand-specific (Lina/SAVIAS no usaría):
+    - emprendedora                      # prefiere "formuladora" o "mujer artesana"
+    - escalar                           # prefiere "crecer con criterio"
+  banned_phrases:
+    - "En el panorama actual"
+    - "En el mundo acelerado de hoy"
+    - "No es solo X, es también Y"
+    - "Más que nunca"
+    - "Vale la pena destacar"
+    - "El santo grial de"
+    - "Game-changer"
+    - "Mover la aguja"
+    - "En conclusión"
+    - "Para finalizar"
+    - "Para ti que eres una mujer"      # banalización
+  emoji_palette:                        # max 5–8; more = more generic
+    use:
+      - "💚"                              # firma
+      - "🧼"
+      - "🌿"
+    avoid:
+      - "🚀"                              # AI tell
+      - "✨"                              # AI tell
+      - "🌟"                              # AI tell
+      - "💪"                              # AI tell
+  format_rules:
+    bold_density: low                   # low | medium | high
+    capslock_policy: never              # never | for_emphasis | freely
+    em_dash_policy: max_1_per_piece     # banned | max_1_per_piece | freely (banned by default; AI tell)
+    parentheses: occasional             # never | occasional | frequent
+    line_breaks: short_paragraphs       # describe rhythm
+ 
+# =============================================================================
+# SECTION 5 — ESTRUCTURA Y RITMO
+# =============================================================================
+section_5_structure_rhythm:
+  sentence_length:
+    avg_words: 14                       # quantitative if corpus available
+    burstiness: high                    # uniform | medium | high (varied = human)
+    notes: Mezcla frases cortas (3–7 palabras) con medias (15–25). Evitar uniformidad.
+  paragraph_length:
+    distribution: 60_30_10              # short_medium_long ratio
+  opening_patterns:                     # 3–5 ways founder opens content
+    - POV-first: "El 90% de los cursos de jabonería son estafas con factura."
+    - Story-first: "Hace tres años Camila no sabía qué era la sosa."
+    - Contrarian-claim: "La receta no es el problema. La receta sin criterio sí."
+    - Direct-address: "A ti, que llevas un año intentando..."
+  closing_patterns:                     # 3–5 ways founder closes content
+    - Signature-phrase: "Chao, chao 💚"
+    - Imperative-CTA: "Comenta EVA y te mando el link."
+    - Reflective-question: "¿Cuál es tu primera reacción al leer esto?"
+    - Declaration: "Eso es todo. Sin más."
+  forbidden_structures:
+    - Triadic symmetry ("rápido, fácil y económico")
+    - Rhetorical question followed immediately by its answer
+    - Listing every benefit with parallel grammar
+    - Em-dashes in clusters (—; —; —;)
+  specificity_discipline:
+    numbers_over_adjectives: required
+    names_over_generic_referents: required
+    dates_over_vague_time: required
+    examples:
+      bad: "Muchas alumnas han transformado su vida"
+      good: "47 alumnas en EVA Lab han facturado su primera venta este trimestre"
+ 
+# =============================================================================
+# SECTION 6 — IDIOSINCRASIAS DEL FOUNDER
+# =============================================================================
+section_6_founder_idiosyncrasies:
+  historias_ancla:                      # 4–8 stories the founder tells repeatedly
+    - id: ancla_01
+      summary: Las señoras mayores en su primer taller que recuperaron identidad
+      use_when: Hablar de propósito más allá del dinero, transformación interna
+    - id: ancla_02
+      summary: Su propia historia de empezar sin laboratorio ni capital
+      use_when: Romper objeción "no tengo lo que hace falta"
+    - id: ancla_03
+      summary: El cierre de Infinite y la decisión de seguir
+      use_when: Vulnerabilidad calculada, autenticidad, transición de marca
+  referencias_culturales:               # books, mentors, podcasts cited
+    - Maguerite Loubière (química cosmética)
+    - El concepto de "saponificación" como metáfora de vida
+  hot_takes:                            # 5–10 declared opinions
+    - La jabonería que se enseña en YouTube gratis está formando una generación de mujeres frustradas
+    - El "todo es válido" en cosmética artesanal mata negocios reales
+    - No todas pueden ser formuladoras y eso está bien
+  tabúes:                               # topics the brand does NOT touch
+    - Política partidista
+    - Religión específica (a pesar de respetar fe)
+    - Ataques a personas (sí a sistemas)
+    - Comparación directa con competidoras nombradas
+  personal_metaphors:                   # founder's unique metaphors
+    - Saponificación como transformación interna ("la sosa transforma la grasa, el método te transforma a ti")
+    - El "criterio" como la diferencia entre cocinera y formuladora
+ 
+# =============================================================================
+# SECTION 7 — EJEMPLOS CANÓNICOS
+# At least 6 (Express) to 15 (Deep). Each is a tagged sample of past content
+# that performs well AND sounds unmistakably like the founder.
+# These become RAG corpus once the app is built.
+# =============================================================================
+section_7_canonical_examples:
+  - id: ex_001
+    format: reel_dolor                  # reel_dolor | reel_noticia | reel_premio | carrusel | email | ig_post | linkedin | tiktok | yt_short
+    mode: ataque                        # which tonal mode from Section 3
+    topic_tags: [tutoriales-gratis, calidad, criterio]
+    performance_tier: top_10            # top_10 | solid | experimental
+    text: |
+      [Texto literal del post/reel/email, exactamente como se publicó.
+       Incluir typos. Incluir emoji. Incluir saltos de línea reales.]
+    why_it_works: |
+      Un párrafo explicando qué hace que esta pieza sea esencialmente
+      esta marca y no genérica. Ejemplo: "Abre con cifra dura (90%),
+      ataca el sistema sin atacar personas, usa la palabra firma
+      'criterio' en el remate, cierra con 'Chao, chao 💚'."
+ 
+# =============================================================================
+# SECTION 8 — CHECKLIST ANTI-SLOP (specific to this brand)
+# =============================================================================
+section_8_anti_slop:
+  must_have:                            # 3–5 things every piece must have
+    - Una cifra concreta o nombre propio (NUNCA "muchas", "varios", "el otro día")
+    - Un guiño a Método EVA o saponificación como metáfora
+    - Remate emocional o signature phrase
+    - Tono dirigido a "ti" (tuteo), nunca "ustedes" plural genérico
+  must_not_have:                        # 5–10 immediate AI/generic signals
+    - Triadic symmetry parallel
+    - Em-dash en exceso
+    - "En el panorama actual" o variantes
+    - Pregunta retórica seguida de su respuesta
+    - "No es solo X, es también Y"
+    - Emoji 🚀✨🌟💪
+    - "Empoderar" en cualquier forma
+  red_flags:                            # patterns that trigger automatic redraft
+    - Apertura con definición ("La jabonería es...")
+    - Cierre vago sin CTA o sin remate
+    - Más de 1 em-dash por párrafo
+    - Frase de >35 palabras
+    - Adjetivo absoluto sin evidencia ("transformacional", "increíble")
+ 
+# =============================================================================
+# SECTION 9 — METADATA OPERATIVA
+# =============================================================================
+section_9_operational:
+  founder_name: Andy Molina             # use the founder's actual name
+  founder_pronouns_treatment: tuteo     # tuteo | ustedeo | voseo | usted
+  default_cta_destination: skool        # skool | vsl | mailing | dm | website
+  default_channels:
+    - instagram
+    - tiktok
+    - youtube_shorts
+    - youtube_long
+  posting_calendar:
+    enabled: true
+    pattern: lun_dolor_mie_noticia_vie_premio
+  methodology_references:               # frameworks/methods to cite as authority
+    - Método CLEE
+    - Método EVA (si aplica a esta marca)
+  relationships:                        # other brands/people in the ecosystem
+    - Lina Toro (SAVIAS) — partner aliada
+    - Dr. Ariel Llamas (HUMANOX) — partner aliado
+  notes_phase_1: |
+    Voice Profile usado en modo manual via skills. Responsable de
+    aplicarlo: Cristhian + community manager de la marca.
+  notes_phase_2: |
+    Cuando CLEE-OS app esté lista, este YAML se carga a la tabla
+    voice_profiles, parsed → JSONB, y feeds RAG dynamic few-shot.
+ 
+# =============================================================================
+# EXTENSIONS (optional brand-specific fields)
+# =============================================================================
+extensions:
+  # Add any brand-specific fields here without breaking the canonical schema.
+  # Downstream skills look only at section_1 through section_9.
+  example_custom_field: ""

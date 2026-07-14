@@ -1,0 +1,13 @@
+Deja de buscar el agente perfecto. Lanza 50.
+
+El gobierno de Alberta (Canadá) auditó 466 millones de líneas de código en 20 horas. Con el método de siempre habría tardado 6 años y medio.
+
+¿El truco? No fue 1 agente genial. Fueron ~50 agentes de Claude trabajando EN PARALELO, cada uno cazando fallos y proponiendo su parche. Y lo más importante: nada se aplicó solo. Un humano revisó y aprobó CADA cambio.
+
+Ese es el salto que quiero que te lleves hoy: divide tu proyecto en tareas, lanza muchos agentes a la vez… y quédate tú con la última palabra.
+
+En el slide 2 tienes el prompt exacto para orquestar tu primer escuadrón. Cópialo y pruébalo.
+
+Comenta PARALELO y te mando el paso a paso completo para montarlo. 👇
+
+#InteligenciaArtificial #AgentesIA #Claude #Automatizacion #ProductividadConIA

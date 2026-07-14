@@ -1,0 +1,56 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;700&family=Fraunces:ital,opsz,wght@1,9..144,600&family=JetBrains+Mono:wght@500;700&family=Caveat:wght@600&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;
+  font-family:'Archivo',sans-serif;background:#151312;color:#F4EFE7;
+  --ink:#F4EFE7;--dim:#B5ACA0;--acc:#E9683C;--glow:rgba(233,104,60,.45);
+  --line:rgba(244,239,231,.16)}
+.hero-fallback{position:absolute;inset:0;z-index:0;
+  background:radial-gradient(ellipse at 50% 30%,#2A2320 0%,#151312 70%)}
+.hero{position:absolute;inset:0;z-index:1;width:100%;height:100%;object-fit:cover}
+.scrim{position:absolute;inset:0;z-index:2;background:
+  linear-gradient(to top,rgba(15,13,12,.96) 0%,rgba(15,13,12,.82) 22%,
+  rgba(15,13,12,.25) 48%,rgba(15,13,12,.12) 62%,rgba(15,13,12,.38) 100%)}
+.grain{position:absolute;inset:0;z-index:3;pointer-events:none}
+.content{position:absolute;inset:0;z-index:4;padding:84px;display:flex;flex-direction:column}
+.masthead{display:flex;justify-content:space-between;align-items:baseline;
+  font-family:'JetBrains Mono';font-weight:500;font-size:20px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--dim)}
+.footer{display:flex;justify-content:space-between;align-items:baseline;margin-top:auto;
+  font-family:'JetBrains Mono';font-weight:500;font-size:20px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--dim)}
+.footer .go{color:var(--acc);font-weight:700}
+.chip{display:inline-block;font-family:'JetBrains Mono';font-weight:700;font-size:22px;
+  letter-spacing:.2em;text-transform:uppercase;color:var(--acc);
+  border:1.5px solid var(--acc);padding:12px 26px;border-radius:6px;
+  background:rgba(21,19,18,.55);backdrop-filter:blur(4px)}
+.monu{font-family:'Archivo Black';line-height:.98;letter-spacing:-.015em;
+  text-transform:uppercase;color:var(--ink);text-shadow:0 4px 40px rgba(0,0,0,.55)}
+.monu .ital{font-family:'Fraunces',serif;font-style:italic;font-weight:600;
+  text-transform:none;color:var(--acc)}
+.body{font-size:34px;line-height:1.42;color:var(--dim)}
+.body b{color:var(--ink);font-weight:700}
+.microlabel{font-family:'JetBrains Mono';font-weight:500;font-size:23px;
+  letter-spacing:.18em;text-transform:uppercase;color:var(--dim)}
+.bignum{font-family:'Archivo Black';color:var(--acc);line-height:.9;
+  letter-spacing:-.02em;text-shadow:0 0 110px var(--glow)}
+</style></head><body style="background:#000">
+<div class="slide">
+ <div class="hero-fallback"></div>
+ <img class="hero" src="/Users/cristhian/Creador de Reels/Camilo/Carruseles/2026-07-08-claude-science-cine/assets/hero-ciencia.png">
+ <div class="scrim"></div><svg class="grain" width="100%" height="100%"><filter id="n">
+<feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2"/>
+<feColorMatrix type="saturate" values="0"/></filter>
+<rect width="100%" height="100%" filter="url(#n)" opacity="0.06"/></svg>
+ <div class="content">
+  <div class="masthead"><span>CAMILO — IA &amp; AGENTES</span><span>JUL 2026</span><span>03/03</span></div>
+  <div style="margin-top:auto">
+   <h2 class="monu" style="font-size:104px">LA CIENCIA YA<br>TIENE <span class="ital">copiloto.</span></h2>
+   <p class="body" style="margin-top:30px;max-width:820px">
+     Beta en macOS y Linux para Pro, Max, Team y Enterprise.
+     ¿Lo quieres ver en acción?</p>
+   <div style="margin-top:34px"><span class="chip">COMENTA "CIENCIA"</span></div>
+  </div>
+  <div class="footer" style="margin-top:64px"><span>@camilo</span></div>
+ </div>
+</div></body></html>

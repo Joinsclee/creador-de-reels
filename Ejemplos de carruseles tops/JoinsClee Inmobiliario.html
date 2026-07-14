@@ -1,0 +1,1000 @@
+<!doctype html>
+<html lang="es" class="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#070A13" />
+  <title>JOINSCLEE Inmobiliario · Sistema de Captación, IA y CRM</title>
+  <meta name="description" content="Te instalamos un sistema que capta tus leads, responde en minutos, califica con IA y agenda solo citas con intención real de compra — funcionando en 14 a 21 días. Exclusivo para el sector inmobiliario." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="icon" type="image/png" href="https://vibe.filesafe.space/1779853814963839930/attachments/5498cf53-d1d5-4dc8-ae73-977545f788d3.png" />
+
+  <meta property="og:title" content="JOINSCLEE Inmobiliario · Captación, IA y CRM instalado en 14 a 21 días" />
+  <meta property="og:description" content="Un sistema que capta, califica con IA y agenda solo citas con intención real de compra. Exclusivo para el sector inmobiliario." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://assets.cdn.filesafe.space/Np6qnux1pM5NRF9JY3lh/media/68e8a4f135e8693434043962.png" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'jc-bg': '#070A13', 'jc-card': '#0E1424', 'jc-border': '#1E293B',
+            'jc-muted': '#94A3B8', 'jc-fg': '#F8FAFC',
+            'jc-primary': '#0070F3', 'jc-secondary': '#0057B3',
+            'jc-red': '#EF4444', 'jc-green': '#22C55E'
+          },
+          fontFamily: {
+            display: ['"Instrument Sans"', 'Inter', 'system-ui', 'sans-serif'],
+            serif: ['"Instrument Serif"', '"Times New Roman"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'Inter', 'system-ui', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    * { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+    html { scroll-behavior: smooth; }
+    html, body { background-color: #070A13; color: #F8FAFC; }
+    body { font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif; line-height: 1.55; }
+    .text-balance { text-wrap: balance; }
+
+    /* ---------- Fondos y divisores de marca ---------- */
+    .bg-grid {
+      background-image:
+        radial-gradient(ellipse 70% 60% at 50% -10%, rgba(0,112,243,0.18), transparent 65%),
+        radial-gradient(circle at 1px 1px, rgba(0,112,243,0.05) 1px, transparent 0);
+      background-size: auto, 32px 32px;
+    }
+    .glow-divider {
+      height: 1px;
+      background: linear-gradient(to right, transparent, #0070F3 50%, transparent);
+      box-shadow: 0 0 24px rgba(0,112,243,0.8);
+      filter: drop-shadow(0 0 10px rgba(0,112,243,0.6));
+    }
+    .hero-orb {
+      position: absolute; inset: -20% -10% auto auto; width: 60vw; height: 60vw;
+      background: radial-gradient(circle at center, rgba(0,112,243,0.25), transparent 60%);
+      filter: blur(40px); pointer-events: none; z-index: 0;
+    }
+
+    /* ---------- Eyebrow (con líneas gradiente) ---------- */
+    .eyebrow { display: inline-flex; align-items: center; gap: 14px; }
+    .eyebrow::before, .eyebrow::after {
+      content: ''; width: 32px; height: 1px;
+      background: linear-gradient(to right, transparent, rgba(0,112,243,0.7), transparent);
+    }
+
+    /* ---------- Highlight serif gradiente ---------- */
+    .hl {
+      background: linear-gradient(180deg, #60A5FA 0%, #0070F3 100%);
+      -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+      font-family: 'Instrument Serif', 'Times New Roman', Georgia, serif;
+      font-style: italic;
+      font-weight: 400;
+    }
+
+    /* ---------- CTA ---------- */
+    .cta-button {
+      background: linear-gradient(180deg, #0F172A 0%, #0070F3 100%);
+      border: 1px solid #0070F3;
+      box-shadow: 0 12px 32px -8px rgba(0,112,243,0.45), inset 0 1px 0 rgba(255,255,255,0.08);
+      transition: all .35s cubic-bezier(0.16, 1, 0.3, 1);
+      position: relative; overflow: hidden;
+    }
+    .cta-button::before {
+      content: ''; position: absolute; inset: 0;
+      background: linear-gradient(180deg, rgba(255,255,255,0.12) 0%, transparent 50%);
+      opacity: 0; transition: opacity .35s ease;
+    }
+    .cta-button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 0 0 6px rgba(0,112,243,0.12), 0 20px 48px -12px rgba(0,112,243,0.7), inset 0 1px 0 rgba(255,255,255,0.12);
+    }
+    .cta-button:hover::before { opacity: 1; }
+    .cta-button svg { transition: transform .3s ease; }
+    .cta-button:hover svg { transform: translateX(4px); }
+    @keyframes cta-glow-pulse {
+      0%, 100% { box-shadow: 0 12px 32px -8px rgba(0,112,243,0.45), 0 0 0 0 rgba(0,112,243,0.4), inset 0 1px 0 rgba(255,255,255,0.08); }
+      50% { box-shadow: 0 12px 32px -8px rgba(0,112,243,0.45), 0 0 0 14px rgba(0,112,243,0), inset 0 1px 0 rgba(255,255,255,0.08); }
+    }
+    .cta-button.cta-pulse { animation: cta-glow-pulse 2.8s ease-out infinite; }
+
+    /* ---------- Tarjetas ---------- */
+    .card-base {
+      background: linear-gradient(180deg, rgba(14,20,36,0.7), rgba(14,20,36,0.3));
+      border: 1px solid rgba(30,41,59,0.6);
+      transition: border-color .3s ease, transform .3s ease, background .3s ease, box-shadow .3s ease;
+    }
+    .card-base:hover {
+      border-color: rgba(0,112,243,0.4);
+      transform: translateY(-2px);
+      background: linear-gradient(180deg, rgba(14,20,36,0.9), rgba(0,112,243,0.04));
+      box-shadow: 0 0 30px rgba(0,112,243,0.15);
+    }
+
+    /* ---------- Chip de sector / garantía ---------- */
+    .sector-chip {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: linear-gradient(180deg, rgba(0,112,243,0.12), rgba(0,112,243,0.04));
+      border: 1px solid rgba(0,112,243,0.25);
+      padding: 8px 18px; border-radius: 999px;
+      font-family: 'Instrument Sans', sans-serif;
+      font-size: 11.5px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase;
+      color: #a9c4ff;
+    }
+
+    .status-dot-sm {
+      width: 5px; height: 5px; border-radius: 9999px; background: #4ADE80;
+      box-shadow: 0 0 6px rgba(74,222,128,0.6);
+      animation: pulse 2.4s ease-in-out infinite; opacity: 0.85;
+    }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.55; } }
+
+    /* ---------- Animaciones de aparición ---------- */
+    .fade-up { opacity: 0; transform: translateY(24px); transition: opacity .85s cubic-bezier(0.16,1,0.3,1), transform .85s cubic-bezier(0.16,1,0.3,1); }
+    .fade-up.is-visible { opacity: 1; transform: translateY(0); }
+    .fade-up.delay-1 { transition-delay: .08s; }
+    .fade-up.delay-2 { transition-delay: .16s; }
+    .fade-up.delay-3 { transition-delay: .24s; }
+
+    @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+    .float-slow { animation: float 7s ease-in-out infinite; }
+
+    /* ---------- INFOGRAFÍA: Anillo "sistema instalado" ---------- */
+    .hero-panel {
+      position: relative; overflow: hidden;
+      display: flex; align-items: center; justify-content: center; gap: 48px;
+      background: linear-gradient(180deg, rgba(14,20,36,0.9), rgba(7,10,19,0.9));
+      border: 1px solid rgba(30,41,59,0.7);
+      border-radius: 22px; padding: 44px; min-height: 220px;
+    }
+    .hero-panel::before {
+      content: ""; position: absolute; inset: 0;
+      background: radial-gradient(circle at 30% 20%, rgba(0,112,243,0.14), transparent 60%);
+    }
+    .ring-wrap { position: relative; width: 154px; height: 154px; z-index: 1; flex-shrink: 0; }
+    .ring-wrap svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+    .ring-bg { fill: none; stroke: rgba(255,255,255,0.06); stroke-width: 8; }
+    .ring-fg {
+      fill: none; stroke: #22C55E; stroke-width: 8; stroke-linecap: round;
+      stroke-dasharray: 408; stroke-dashoffset: 408;
+      filter: drop-shadow(0 0 6px rgba(34,197,94,0.5));
+      transition: stroke-dashoffset 1.8s cubic-bezier(.2, .8, .2, 1);
+    }
+    .ring-label { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+    .ring-label b { font-size: 28px; font-family: 'Instrument Sans', sans-serif; font-weight: 700; color: #fff; }
+    .ring-label span { font-size: 10px; color: var(--jc-muted, #94A3B8); letter-spacing: 0.1em; text-transform: uppercase; margin-top: 3px; color: #94A3B8; }
+    .hero-panel-text { z-index: 1; max-width: 280px; }
+    .hero-panel-text b { display: block; color: #fff; font-family: 'Instrument Sans', sans-serif; font-size: 14.5px; letter-spacing: .01em; margin-bottom: 8px; }
+    .hero-panel-text p { color: #94A3B8; font-size: 13px; line-height: 1.5; }
+
+    /* ---------- INFOGRAFÍA: System diagram (llave en mano) ---------- */
+    .system-diagram-wrap { max-width: 560px; margin: 0 auto; position: relative; padding: 8px; }
+    .system-diagram-wrap::before {
+      content: ''; position: absolute; inset: 8% 8%;
+      background: radial-gradient(circle at center, rgba(0,112,243,0.15), transparent 65%);
+      filter: blur(40px); pointer-events: none; z-index: 0;
+    }
+    .system-diagram { width: 100%; height: auto; display: block; position: relative; z-index: 1; }
+    .orbit-ring { fill: none; stroke: rgba(0,112,243,0.2); stroke-width: 1; stroke-dasharray: 3 5; animation: orbit-rotate 60s linear infinite; transform-origin: 220px 220px; }
+    @keyframes orbit-rotate { to { transform: rotate(360deg); } }
+    .connector { fill: none; stroke: url(#lineGradient); stroke-width: 1.5; stroke-linecap: round; stroke-dasharray: 160; stroke-dashoffset: 160; transition: stroke-dashoffset 0.9s cubic-bezier(0.65,0,0.35,1); }
+    .diagram-active .connector { stroke-dashoffset: 0; }
+    .diagram-active .connector.c1 { transition-delay: 0.45s; }
+    .diagram-active .connector.c2 { transition-delay: 0.6s; }
+    .diagram-active .connector.c3 { transition-delay: 0.75s; }
+    .diagram-active .connector.c4 { transition-delay: 0.9s; }
+    .diagram-active .connector.c5 { transition-delay: 1.05s; }
+    .diagram-active .connector.c6 { transition-delay: 1.2s; }
+    .diagram-active .connector.c7 { transition-delay: 1.35s; }
+    .diagram-node { opacity: 0; transition: opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1); }
+    .diagram-active .diagram-node { opacity: 1; }
+    .diagram-node .node-bg { transition: stroke .3s ease, fill .3s ease; }
+    .diagram-active .diagram-node.n1 { transition-delay: 1.0s; }
+    .diagram-active .diagram-node.n2 { transition-delay: 1.15s; }
+    .diagram-active .diagram-node.n3 { transition-delay: 1.3s; }
+    .diagram-active .diagram-node.n4 { transition-delay: 1.45s; }
+    .diagram-active .diagram-node.n5 { transition-delay: 1.6s; }
+    .diagram-active .diagram-node.n6 { transition-delay: 1.75s; }
+    .diagram-active .diagram-node.n7 { transition-delay: 1.9s; }
+    .node-bg { fill: #0E1424; stroke: rgba(0,112,243,0.55); stroke-width: 1.5; transition: stroke .3s ease, fill .3s ease; }
+    .diagram-node:hover .node-bg { stroke: rgba(0,112,243,0.95); fill: #0F1A30; }
+    .node-icon { stroke: #60A5FA; transition: stroke .3s ease; }
+    .diagram-node:hover .node-icon { stroke: #FFFFFF; }
+    .node-label { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 10px; font-weight: 600; fill: rgba(248,250,252,0.65); text-transform: uppercase; letter-spacing: 0.15em; }
+    .center-aura { fill: rgba(0,112,243,0.18); animation: center-aura-pulse 2.6s ease-in-out infinite; transform-origin: center; }
+    @keyframes center-aura-pulse { 0%, 100% { transform: scale(1); opacity: 0.6; } 50% { transform: scale(1.18); opacity: 0.3; } }
+    .center-bg { fill: url(#centerGradient); stroke: #0070F3; stroke-width: 1.5; }
+    .center-text { font-family: 'Instrument Serif', 'Times New Roman', serif; font-style: italic; font-size: 34px; fill: #FFFFFF; pointer-events: none; }
+    .particle { fill: #60A5FA; filter: drop-shadow(0 0 4px #0070F3) drop-shadow(0 0 8px rgba(0,112,243,0.6)); }
+
+    /* ---------- INFOGRAFÍA: Embudo animado (problema) ---------- */
+    .funnel-svg { width: 100%; max-width: 260px; height: auto; margin: 0 auto; display: block; }
+    .funnel-outline { stroke-dasharray: 700; stroke-dashoffset: 700; animation: funnel-draw 2s cubic-bezier(0.65,0,0.35,1) forwards; animation-play-state: paused; }
+    .funnel-active .funnel-outline { animation-play-state: running; }
+    @keyframes funnel-draw { to { stroke-dashoffset: 0; } }
+    .lead-good { animation: lead-fall 3.4s linear infinite; opacity: 0; animation-play-state: paused; }
+    .funnel-active .lead-good { animation-play-state: running; }
+    .lead-good.l2 { animation-delay: -1.1s; }
+    .lead-good.l3 { animation-delay: -2.2s; }
+    @keyframes lead-fall {
+      0% { transform: translateY(-20px); opacity: 0; }
+      10% { opacity: 1; }
+      45% { transform: translateY(80px); opacity: 1; }
+      55% { transform: translateY(95px) scale(0.7); opacity: 0.8; }
+      100% { transform: translateY(220px) scale(0.7); opacity: 0; }
+    }
+    .lead-lost { animation: lead-leak 2.8s ease-in infinite; opacity: 0; animation-play-state: paused; }
+    .funnel-active .lead-lost { animation-play-state: running; }
+    .lead-lost.r1 { animation-delay: -0.6s; }
+    .lead-lost.r2 { animation-delay: -1.8s; }
+    @keyframes lead-leak {
+      0% { transform: translate(0,0); opacity: 0; }
+      20% { opacity: 1; }
+      100% { transform: translate(var(--lx, 60px), 60px); opacity: 0; }
+    }
+
+    /* ---------- Tarjeta de beneficio ---------- */
+    .benefit-num {
+      font-family: 'Instrument Serif', serif; font-style: italic;
+      font-size: 28px; color: #60A5FA; opacity: 0.6; display: block; margin-bottom: 8px;
+    }
+    .deliver-icon {
+      width: 40px; height: 40px; border-radius: 11px;
+      background: rgba(0,112,243,0.12); border: 1px solid rgba(0,112,243,0.3);
+      display: flex; align-items: center; justify-content: center; color: #60A5FA; margin-bottom: 16px;
+    }
+
+    /* ---------- INFOGRAFÍA: Timeline (proceso) ---------- */
+    .timeline { max-width: 640px; margin: 0 auto; }
+    .tl-item { display: flex; gap: 22px; padding-bottom: 34px; position: relative; }
+    .tl-item.fade-up { opacity: 0; transform: translateX(-16px); transition: opacity .7s cubic-bezier(0.16,1,0.3,1), transform .7s cubic-bezier(0.16,1,0.3,1); }
+    .tl-item.fade-up.is-visible { opacity: 1; transform: translateX(0); }
+    .tl-item:not(:last-child)::before {
+      content: ""; position: absolute; left: 6px; top: 20px; bottom: -14px; width: 1px;
+      background: linear-gradient(to bottom, rgba(0,112,243,0.4), rgba(30,41,59,0.5));
+    }
+    .tl-dot {
+      width: 13px; height: 13px; border-radius: 50%; background: #0070F3; flex-shrink: 0; margin-top: 5px;
+      box-shadow: 0 0 0 4px rgba(0,112,243,0.15);
+    }
+    .tl-item.done .tl-dot { background: #22C55E; box-shadow: 0 0 0 4px rgba(34,197,94,0.15); }
+    .tl-tag { font-family: 'Instrument Sans', sans-serif; font-size: 10.5px; letter-spacing: 0.1em; text-transform: uppercase; color: #60A5FA; font-weight: 600; margin-bottom: 5px; }
+    .tl-item.done .tl-tag { color: #4ADE80; }
+
+    /* ---------- Ideal / fit cards ---------- */
+    .fit-card {
+      background: linear-gradient(180deg, rgba(14,20,36,0.7), rgba(14,20,36,0.3));
+      border: 1px solid rgba(30,41,59,0.6); border-radius: 18px; padding: 30px;
+      transition: border-color .3s ease, transform .3s ease, box-shadow .3s ease;
+    }
+    .fit-card.yes:hover { border-color: rgba(0,112,243,0.45); transform: translateY(-2px); box-shadow: 0 10px 30px -10px rgba(0,112,243,0.25); }
+    .fit-card.no { border-color: rgba(239,68,68,0.22); }
+    .fit-card.no:hover { border-color: rgba(239,68,68,0.4); transform: translateY(-2px); }
+    .fit-card ul { list-style: none; margin: 0; padding: 0; }
+    .fit-card li { display: flex; gap: 11px; font-size: 14px; color: #cdd6ea; margin-bottom: 13px; align-items: flex-start; line-height: 1.45; }
+    .fit-card li:last-child { margin-bottom: 0; }
+    .fit-card.yes li::before { content: "✓"; color: #60A5FA; font-weight: 700; flex-shrink: 0; }
+    .fit-card.no li::before { content: "✕"; color: #EF4444; font-weight: 700; flex-shrink: 0; }
+
+    /* ---------- FAQ ---------- */
+    .faq-item {
+      border: 1px solid rgba(30,41,59,0.7); border-radius: 14px; margin-bottom: 12px; overflow: hidden;
+      background: linear-gradient(180deg, rgba(14,20,36,0.6), rgba(14,20,36,0.25));
+      transition: border-color .3s ease;
+    }
+    .faq-item.open { border-color: rgba(0,112,243,0.4); }
+    .faq-q {
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      padding: 18px 22px; cursor: pointer;
+      font-family: 'Instrument Sans', sans-serif; font-weight: 600; font-size: 15px; color: #fff;
+    }
+    .faq-q:focus-visible { outline: 2px solid rgba(0,112,243,0.65); outline-offset: -2px; border-radius: 12px; }
+    .faq-q .plus { font-size: 20px; color: #60A5FA; transition: transform 0.3s ease; font-weight: 300; flex-shrink: 0; }
+    .faq-item.open .plus { transform: rotate(45deg); }
+    .faq-a { max-height: 0; overflow: hidden; transition: max-height 0.35s ease; }
+    .faq-a p { padding: 0 22px 18px; font-size: 14px; color: #94A3B8; line-height: 1.55; }
+
+    /* ---------- Escudo garantía ---------- */
+    .shield {
+      width: 64px; height: 64px; margin: 0 auto 22px; border-radius: 50%;
+      background: rgba(0,112,243,0.1); border: 1px solid rgba(0,112,243,0.35);
+      display: flex; align-items: center; justify-content: center; color: #60A5FA;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .float-slow, .cta-button.cta-pulse, .status-dot-sm,
+      .orbit-ring, .center-aura, .particle, .connector, .diagram-node,
+      .funnel-outline, .lead-good, .lead-lost { animation: none !important; }
+      .fade-up, .tl-item.fade-up { opacity: 1 !important; transform: none !important; transition: none !important; }
+      .ring-fg { transition: none !important; }
+      .diagram-node { opacity: 1 !important; }
+      .funnel-outline { stroke-dashoffset: 0 !important; }
+    }
+
+    /* === GHL embed safety: fuerza full-width sin que el builder rompa proporciones === */
+    html, body { margin: 0 !important; padding: 0 !important; width: 100% !important; max-width: 100vw !important; overflow-x: hidden !important; }
+    .c-section, .c-wrapper, .row-wrapper, .col,
+    .hl_page-creator--row, .full-section,
+    [data-section-id], .c-section-content,
+    .ghl-page, .ghl-section, .funnel-section {
+      max-width: 100% !important; width: 100% !important; padding: 0 !important; margin: 0 !important;
+    }
+    .force-full-width {
+      width: 100vw !important; max-width: 100vw !important;
+      margin-left: calc(50% - 50vw) !important; margin-right: calc(50% - 50vw) !important; position: relative;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="force-full-width sticky top-0 z-50 backdrop-blur-md bg-jc-bg/80 border-b border-jc-border/40">
+    <div class="relative max-w-6xl mx-auto px-6 py-3 flex items-center justify-center">
+      <a href="#" class="flex items-center gap-3 group" aria-label="JoinsClee Inmobiliario — inicio">
+        <img src="https://vibe.filesafe.space/1779853814963839930/attachments/5498cf53-d1d5-4dc8-ae73-977545f788d3.png" alt="JoinsClee" class="h-8 w-8 rounded-lg" />
+        <span class="flex flex-col leading-none">
+          <span class="font-display text-2xl tracking-[0.22em] font-medium group-hover:text-jc-primary transition-colors">JOINSCLEE</span>
+          <span class="font-display text-[9.5px] tracking-[0.34em] text-jc-muted/70 font-semibold mt-1">INMOBILIARIO</span>
+        </span>
+      </a>
+      <div class="hidden md:flex absolute right-6 top-1/2 -translate-y-1/2 items-center gap-2 text-[10px] uppercase tracking-[0.2em] text-jc-muted/50">
+        <span class="status-dot-sm"></span>
+        <span class="hidden lg:inline">Agenda disponible</span>
+      </div>
+      <a href="#agendar" class="md:hidden absolute right-6 top-1/2 -translate-y-1/2 text-xs uppercase tracking-wider text-jc-primary/80 font-medium">Agendar</a>
+    </div>
+  </header>
+
+  <main class="force-full-width">
+
+    <!-- ============ 1. HERO ============ -->
+    <section class="force-full-width relative bg-grid pt-10 md:pt-16 pb-16 md:pb-24 overflow-hidden">
+      <div class="hero-orb"></div>
+      <div class="relative max-w-6xl mx-auto px-6 z-10 text-center">
+
+        <div class="mb-6 fade-up">
+          <span class="sector-chip">🏗 Exclusivo para el sector inmobiliario</span>
+        </div>
+
+        <h1 class="font-serif font-normal text-[2rem] sm:text-4xl md:text-[3rem] leading-[1.08] tracking-tight max-w-4xl mx-auto text-balance fade-up delay-1">
+          Tu sistema de <span class="hl">captación, IA y CRM</span> instalado y funcionando en <span class="hl">14 a 21 días</span>, no en meses.
+        </h1>
+
+        <p class="mt-5 text-base md:text-lg text-jc-muted/90 max-w-2xl mx-auto leading-relaxed text-balance fade-up delay-2">
+          Te instalamos un sistema que capta tus leads, responde en minutos, califica con IA y agenda solo citas con intención real de compra — para que tu equipo cierre más ventas, en 14 a 21 días.
+        </p>
+
+        <p class="mt-4 text-sm md:text-[15px] text-jc-muted/70 italic max-w-xl mx-auto fade-up delay-2">
+          Diseñado para desarrolladoras, constructoras, comercializadoras, inmobiliarias y agentes con proyecto o cartera activa — no para propiedades individuales.
+        </p>
+
+        <div class="mt-8 flex flex-col items-center gap-4 fade-up delay-3">
+          <a href="#agendar" class="cta-button cta-pulse inline-flex items-center gap-3 text-white font-semibold text-base md:text-lg px-10 py-5 md:px-12 md:py-6 rounded-full">
+            <span>Agenda Consultoría Gratuita</span>
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+          <div class="inline-flex items-center gap-2 text-[11px] md:text-xs uppercase tracking-[0.22em] text-jc-muted">
+            <svg class="w-3.5 h-3.5 text-jc-primary" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            + Incluye diagnóstico de tu proyecto inmobiliario (PDF)
+          </div>
+        </div>
+
+        <!-- Panel visual: anillo "sistema instalado" -->
+        <div class="hero-panel max-w-2xl mx-auto mt-14 fade-up delay-3 flex-col sm:flex-row text-left">
+          <div class="ring-wrap">
+            <svg viewBox="0 0 150 150" aria-hidden="true">
+              <circle class="ring-bg" cx="75" cy="75" r="65" />
+              <circle class="ring-fg" id="ringFg" cx="75" cy="75" r="65" />
+            </svg>
+            <div class="ring-label"><b id="ringNum">0%</b><span>Sistema instalado</span></div>
+          </div>
+          <div class="hero-panel-text text-center sm:text-left">
+            <b>Captación → Calificación → CRM → Cita agendada</b>
+            <p>Así se ve tu operación comercial una vez el sistema está corriendo solo, 24/7.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 2. LLAVE EN MANO ============ -->
+    <section class="force-full-width relative py-20 md:py-28 border-t border-jc-border/30 bg-gradient-to-b from-jc-bg to-[#050811]">
+      <div class="max-w-4xl mx-auto px-6 text-center">
+        <div class="fade-up">
+          <span class="eyebrow uppercase tracking-[0.3em] text-[11px] md:text-xs text-jc-primary/90 font-medium">
+            Llave en mano
+          </span>
+          <h2 class="mt-5 font-serif font-normal text-3xl sm:text-4xl md:text-[2.75rem] leading-[1.1] tracking-tight max-w-2xl mx-auto text-balance">
+            Es una implementación <span class="hl">llave en mano</span>.
+          </h2>
+          <p class="mt-6 text-base md:text-lg text-jc-muted/90 max-w-2xl mx-auto leading-relaxed text-balance">
+            Nosotros gestionamos tus campañas de captación y construimos tu sistema de ventas automatizado para que, además de captar leads de compradores interesados, puedas calificarlos con IA, dar seguimiento, agendar citas y ordenar el pipeline de tu proyecto — de forma organizada y escalable.
+          </p>
+        </div>
+
+        <div class="system-diagram-wrap mt-12 md:mt-14 fade-up">
+          <svg class="system-diagram" viewBox="0 0 440 440" xmlns="http://www.w3.org/2000/svg" aria-label="Sistema de Ventas Llave en Mano: CRM, Funnel, WhatsApp, Agente IA, Pipeline, Calendario, Automatización">
+            <defs>
+              <radialGradient id="centerGradient" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#0070F3" stop-opacity="0.95"/>
+                <stop offset="100%" stop-color="#0057B3" stop-opacity="0.85"/>
+              </radialGradient>
+              <linearGradient id="lineGradient" gradientUnits="userSpaceOnUse" x1="70" y1="70" x2="370" y2="370">
+                <stop offset="0%" stop-color="#0070F3" stop-opacity="0.8"/>
+                <stop offset="100%" stop-color="#0070F3" stop-opacity="0.3"/>
+              </linearGradient>
+              <path id="path1" d="M 220 220 L 220 75"/>
+              <path id="path2" d="M 220 220 L 333 130"/>
+              <path id="path3" d="M 220 220 L 361 252"/>
+              <path id="path4" d="M 220 220 L 283 351"/>
+              <path id="path5" d="M 220 220 L 157 351"/>
+              <path id="path6" d="M 220 220 L 79 252"/>
+              <path id="path7" d="M 220 220 L 107 130"/>
+            </defs>
+
+            <circle class="orbit-ring" cx="220" cy="220" r="150"/>
+
+            <use href="#path1" class="connector c1"/>
+            <use href="#path2" class="connector c2"/>
+            <use href="#path3" class="connector c3"/>
+            <use href="#path4" class="connector c4"/>
+            <use href="#path5" class="connector c5"/>
+            <use href="#path6" class="connector c6"/>
+            <use href="#path7" class="connector c7"/>
+
+            <circle r="3.5" class="particle">
+              <animateMotion dur="2.8s" begin="2s" repeatCount="indefinite"><mpath href="#path1"/></animateMotion>
+              <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="2.8s" begin="2s" repeatCount="indefinite"/>
+            </circle>
+            <circle r="3.5" class="particle">
+              <animateMotion dur="2.8s" begin="2.5s" repeatCount="indefinite"><mpath href="#path2"/></animateMotion>
+              <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="2.8s" begin="2.5s" repeatCount="indefinite"/>
+            </circle>
+            <circle r="3.5" class="particle">
+              <animateMotion dur="2.8s" begin="2.2s" repeatCount="indefinite"><mpath href="#path3"/></animateMotion>
+              <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="2.8s" begin="2.2s" repeatCount="indefinite"/>
+            </circle>
+            <circle r="3.5" class="particle">
+              <animateMotion dur="2.8s" begin="2.7s" repeatCount="indefinite"><mpath href="#path4"/></animateMotion>
+              <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="2.8s" begin="2.7s" repeatCount="indefinite"/>
+            </circle>
+            <circle r="3.5" class="particle">
+              <animateMotion dur="2.8s" begin="2.3s" repeatCount="indefinite"><mpath href="#path5"/></animateMotion>
+              <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="2.8s" begin="2.3s" repeatCount="indefinite"/>
+            </circle>
+            <circle r="3.5" class="particle">
+              <animateMotion dur="2.8s" begin="2.6s" repeatCount="indefinite"><mpath href="#path6"/></animateMotion>
+              <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="2.8s" begin="2.6s" repeatCount="indefinite"/>
+            </circle>
+            <circle r="3.5" class="particle">
+              <animateMotion dur="2.8s" begin="2.4s" repeatCount="indefinite"><mpath href="#path7"/></animateMotion>
+              <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="2.8s" begin="2.4s" repeatCount="indefinite"/>
+            </circle>
+
+            <g class="diagram-node n1" transform="translate(220 75)">
+              <circle class="node-bg" r="30"/>
+              <g class="node-icon" transform="translate(-12 -12)" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                <line x1="3" y1="10" x2="21" y2="10"/>
+                <line x1="3" y1="14" x2="21" y2="14"/>
+                <line x1="9" y1="5" x2="9" y2="19"/>
+              </g>
+              <text class="node-label" y="52" text-anchor="middle">CRM</text>
+            </g>
+
+            <g class="diagram-node n2" transform="translate(333 130)">
+              <circle class="node-bg" r="30"/>
+              <g class="node-icon" transform="translate(-12 -12)" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/>
+              </g>
+              <text class="node-label" y="52" text-anchor="middle">FUNNEL</text>
+            </g>
+
+            <g class="diagram-node n3" transform="translate(361 252)">
+              <circle class="node-bg" r="30"/>
+              <g class="node-icon" transform="translate(-12 -12)" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              </g>
+              <text class="node-label" y="52" text-anchor="middle">WHATSAPP</text>
+            </g>
+
+            <g class="diagram-node n4" transform="translate(283 351)">
+              <circle class="node-bg" r="30"/>
+              <g class="node-icon" transform="translate(-12 -12)" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 8V4H8"/>
+                <rect x="4" y="8" width="16" height="12" rx="2"/>
+                <path d="M2 14h2"/>
+                <path d="M20 14h2"/>
+                <path d="M15 13v2"/>
+                <path d="M9 13v2"/>
+              </g>
+              <text class="node-label" y="52" text-anchor="middle">AGENTE IA</text>
+            </g>
+
+            <g class="diagram-node n5" transform="translate(157 351)">
+              <circle class="node-bg" r="30"/>
+              <g class="node-icon" transform="translate(-12 -12)" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="6" width="4" height="14" rx="1"/>
+                <rect x="10" y="6" width="4" height="10" rx="1"/>
+                <rect x="17" y="6" width="4" height="6" rx="1"/>
+              </g>
+              <text class="node-label" y="52" text-anchor="middle">PIPELINE</text>
+            </g>
+
+            <g class="diagram-node n6" transform="translate(79 252)">
+              <circle class="node-bg" r="30"/>
+              <g class="node-icon" transform="translate(-12 -12)" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                <line x1="16" y1="2" x2="16" y2="6"/>
+                <line x1="8" y1="2" x2="8" y2="6"/>
+                <line x1="3" y1="10" x2="21" y2="10"/>
+              </g>
+              <text class="node-label" y="52" text-anchor="middle">CALENDARIO</text>
+            </g>
+
+            <g class="diagram-node n7" transform="translate(107 130)">
+              <circle class="node-bg" r="30"/>
+              <g class="node-icon" transform="translate(-12 -12)" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+              </g>
+              <text class="node-label" y="52" text-anchor="middle">AUTOMATIZACIÓN</text>
+            </g>
+
+            <g class="node-center" transform="translate(220 220)">
+              <circle class="center-aura" r="55"/>
+              <circle class="center-bg" r="40"/>
+              <text class="center-text" y="11" text-anchor="middle">JC</text>
+            </g>
+          </svg>
+        </div>
+        <p class="max-w-lg mx-auto text-sm md:text-[15px] text-jc-muted/70 italic fade-up">
+          Especialmente si ya tienes un proyecto en venta y quieres profesionalizar la captación y el cierre — tengas o no campañas corriendo hoy.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ 3. EL VERDADERO PROBLEMA ============ -->
+    <section class="force-full-width relative py-20 md:py-28 border-t border-jc-border/30 bg-grid">
+      <div class="max-w-3xl mx-auto px-6 text-center">
+        <div class="fade-up">
+          <span class="eyebrow uppercase tracking-[0.3em] text-[11px] md:text-xs text-jc-primary/90 font-medium">
+            El verdadero problema
+          </span>
+          <h2 class="mt-5 font-serif font-normal text-3xl sm:text-4xl md:text-[2.75rem] leading-[1.1] tracking-tight max-w-2xl mx-auto text-balance">
+            El problema no es <span class="hl">conseguir más leads</span>.
+          </h2>
+          <p class="mt-6 text-base md:text-lg text-jc-muted/90 max-w-2xl mx-auto leading-relaxed text-balance">
+            Muchas veces los leads que ya llegan por tus anuncios no reciben seguimiento, se enfrían por falta de respuesta, y no se llega a agendar la visita ni cerrar la venta.
+          </p>
+        </div>
+
+        <div class="funnel-wrap mt-10 md:mt-12 mb-3 max-w-xs mx-auto fade-up">
+          <svg class="funnel-svg" viewBox="0 0 200 240" xmlns="http://www.w3.org/2000/svg">
+            <text x="100" y="14" text-anchor="middle" fill="rgba(148,163,184,0.7)" style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 9px; letter-spacing: 0.15em; text-transform: uppercase;">Leads entrantes</text>
+            <path class="funnel-outline" d="M 20 30 L 180 30 L 130 110 L 130 210 L 70 210 L 70 110 Z"
+                  fill="none" stroke="#0070F3" stroke-width="1.5" stroke-linejoin="round"
+                  style="filter: drop-shadow(0 0 6px rgba(0,112,243,0.4));"/>
+            <text x="100" y="232" text-anchor="middle" fill="#60A5FA" style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 9px; letter-spacing: 0.15em; text-transform: uppercase;">Cierres</text>
+            <g transform="translate(100, 25)">
+              <circle class="lead-good" cx="0" cy="0" r="4" fill="#60A5FA" style="filter: drop-shadow(0 0 4px #0070F3);"/>
+              <circle class="lead-good l2" cx="-8" cy="0" r="4" fill="#60A5FA" style="filter: drop-shadow(0 0 4px #0070F3);"/>
+              <circle class="lead-good l3" cx="8" cy="0" r="4" fill="#60A5FA" style="filter: drop-shadow(0 0 4px #0070F3);"/>
+            </g>
+            <circle class="lead-lost" cx="75" cy="90" r="3" fill="#EF4444" style="--lx: -50px; filter: drop-shadow(0 0 3px #EF4444);"/>
+            <circle class="lead-lost r1" cx="78" cy="100" r="3" fill="#EF4444" style="--lx: -55px; filter: drop-shadow(0 0 3px #EF4444);"/>
+            <circle class="lead-lost r2" cx="125" cy="95" r="3" fill="#EF4444" style="--lx: 55px; filter: drop-shadow(0 0 3px #EF4444);"/>
+          </svg>
+          <p class="text-center mt-3 text-[11px] uppercase tracking-[0.2em] text-jc-muted/60">
+            <span class="text-red-400">×</span> Leads que se pierden &nbsp;·&nbsp; <span class="text-jc-primary/80">●</span> Leads que avanzan
+          </p>
+        </div>
+
+        <div class="glow-divider max-w-md mx-auto my-10 md:my-12 rounded-full fade-up"></div>
+
+        <p class="text-center font-serif font-normal text-2xl md:text-3xl leading-tight text-balance fade-up">
+          En JoinsClee Inmobiliario <span class="hl">instalamos el sistema</span> para que eso deje de pasar.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ 4. BENEFICIOS ============ -->
+    <section id="beneficios" class="force-full-width relative py-20 md:py-28 border-t border-jc-border/30 bg-gradient-to-b from-jc-bg to-[#050811]">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="text-center mb-14 md:mb-16 fade-up">
+          <span class="eyebrow uppercase tracking-[0.3em] text-[11px] md:text-xs text-jc-primary/90 font-medium">
+            Beneficios
+          </span>
+          <h2 class="mt-5 font-serif font-normal text-3xl sm:text-4xl md:text-[2.75rem] leading-[1.1] tracking-tight max-w-3xl mx-auto text-balance">
+            Lo que <span class="hl">cambia en tu proyecto</span> cuando tienes un sistema instalado.
+          </h2>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6 fade-up">
+          <div class="card-base rounded-2xl p-7">
+            <span class="benefit-num">01</span>
+            <h3 class="font-display text-base font-bold mb-2.5 leading-snug">Ya no dependes de otra agencia para captar leads.</h3>
+            <p class="text-sm text-jc-muted leading-relaxed">Gestionamos tus campañas de Meta Ads para que la captación y el sistema de ventas vivan en un solo lugar, con un solo responsable.</p>
+          </div>
+          <div class="card-base rounded-2xl p-7">
+            <span class="benefit-num">02</span>
+            <h3 class="font-display text-base font-bold mb-2.5 leading-snug">Ves de dónde sale cada venta.</h3>
+            <p class="text-sm text-jc-muted leading-relaxed">Un solo tablero, no un Excel de la semana pasada — sabes qué anuncio, qué proyecto y qué asesor generó cada cierre.</p>
+          </div>
+          <div class="card-base rounded-2xl p-7">
+            <span class="benefit-num">03</span>
+            <h3 class="font-display text-base font-bold mb-2.5 leading-snug">Ningún lead se enfría.</h3>
+            <p class="text-sm text-jc-muted leading-relaxed">Respuesta en minutos, no en horas, 24/7 y en español — el que escribe a las 9pm también recibe atención.</p>
+          </div>
+          <div class="card-base rounded-2xl p-7">
+            <span class="benefit-num">04</span>
+            <h3 class="font-display text-base font-bold mb-2.5 leading-snug">Tu equipo solo atiende citas calificadas.</h3>
+            <p class="text-sm text-jc-muted leading-relaxed">Dejan de perseguir curiosos y se concentran en cerrar a quien de verdad va a comprar.</p>
+          </div>
+          <div class="card-base rounded-2xl p-7">
+            <span class="benefit-num">05</span>
+            <h3 class="font-display text-base font-bold mb-2.5 leading-snug">La cartera se queda contigo.</h3>
+            <p class="text-sm text-jc-muted leading-relaxed">Todo vive en el CRM — si un asesor se va, el historial y el contacto se quedan en la empresa.</p>
+          </div>
+          <div class="card-base rounded-2xl p-7">
+            <span class="benefit-num">06</span>
+            <h3 class="font-display text-base font-bold mb-2.5 leading-snug">Entras a la Junta con respuestas.</h3>
+            <p class="text-sm text-jc-muted leading-relaxed">Reportes claros de costo por cita, no promesas que no puedes sustentar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 5. ENTREGABLES ============ -->
+    <section id="entregables" class="force-full-width relative py-20 md:py-28 border-t border-jc-border/30 bg-grid">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="text-center mb-14 md:mb-16 fade-up">
+          <span class="eyebrow uppercase tracking-[0.3em] text-[11px] md:text-xs text-jc-primary/90 font-medium">
+            Entregables
+          </span>
+          <h2 class="mt-5 font-serif font-normal text-3xl sm:text-4xl md:text-[2.75rem] leading-[1.1] tracking-tight max-w-3xl mx-auto text-balance">
+            Esto es <span class="hl">exactamente lo que recibes</span> instalado y funcionando.
+          </h2>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6 fade-up">
+          <div class="card-base rounded-2xl p-7">
+            <div class="deliver-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="9" width="7" height="11"/><rect x="9.5" y="4" width="7" height="16"/><rect x="17" y="12" width="5" height="8"/></svg></div>
+            <h3 class="font-display text-base font-bold mb-2.5 leading-snug">Gestión de campañas de captación (Meta Ads)</h3>
+            <p class="text-sm text-jc-muted leading-relaxed">Corremos y optimizamos tus anuncios para que el sistema reciba leads reales, no solo los procese.</p>
+          </div>
+          <div class="card-base rounded-2xl p-7">
+            <div class="deliver-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></svg></div>
+            <h3 class="font-display text-base font-bold mb-2.5 leading-snug">CRM inmobiliario sobre GoHighLevel</h3>
+            <p class="text-sm text-jc-muted leading-relaxed">Centraliza leads, conversaciones y oportunidades por proyecto en una sola plataforma.</p>
+          </div>
+          <div class="card-base rounded-2xl p-7">
+            <div class="deliver-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-9 8.4 8.5 8.5 0 0 1-4-1L3 20l1.1-4a8.5 8.5 0 1 1 17-4.5z"/></svg></div>
+            <h3 class="font-display text-base font-bold mb-2.5 leading-snug">Agente de IA en WhatsApp 24/7</h3>
+            <p class="text-sm text-jc-muted leading-relaxed">Responde, califica y agenda citas con intención real de compra, sin importar la hora.</p>
+          </div>
+          <div class="card-base rounded-2xl p-7">
+            <div class="deliver-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg></div>
+            <h3 class="font-display text-base font-bold mb-2.5 leading-snug">Automatización de seguimiento</h3>
+            <p class="text-sm text-jc-muted leading-relaxed">Secuencia de contacto programada — nadie vuelve a quedar sin respuesta.</p>
+          </div>
+          <div class="card-base rounded-2xl p-7">
+            <div class="deliver-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18M7 15l4-6 4 3 5-8"/></svg></div>
+            <h3 class="font-display text-base font-bold mb-2.5 leading-snug">Dashboard visual simple</h3>
+            <p class="text-sm text-jc-muted leading-relaxed">Costo por cita, citas agendadas y origen de cada venta, en un solo vistazo.</p>
+          </div>
+          <div class="card-base rounded-2xl p-7">
+            <div class="deliver-icon"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="7" r="4"/><path d="M17 11a4 4 0 1 0 0-8M23 21v-2a4 4 0 0 0-3-3.87M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/></svg></div>
+            <h3 class="font-display text-base font-bold mb-2.5 leading-snug">Equipo comercial capacitado</h3>
+            <p class="text-sm text-jc-muted leading-relaxed">Formación para tu equipo — no te dejamos con un sistema que nadie sabe operar.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. NUESTRO PROCESO ============ -->
+    <section id="proceso" class="force-full-width relative py-20 md:py-28 border-t border-jc-border/30 bg-gradient-to-b from-jc-bg to-[#050811]">
+      <div class="max-w-6xl mx-auto px-6">
+        <div class="text-center mb-14 md:mb-16 fade-up">
+          <span class="eyebrow uppercase tracking-[0.3em] text-[11px] md:text-xs text-jc-primary/90 font-medium">
+            Nuestro proceso
+          </span>
+          <h2 class="mt-5 font-serif font-normal text-3xl sm:text-4xl md:text-[2.75rem] leading-[1.1] tracking-tight max-w-2xl mx-auto text-balance">
+            En <span class="hl">14 a 21 días</span>, operativo.
+          </h2>
+        </div>
+
+        <div class="timeline">
+          <div class="tl-item done fade-up">
+            <div class="tl-dot"></div>
+            <div>
+              <div class="tl-tag">Día 0</div>
+              <h3 class="font-display text-lg font-bold mb-1.5">Diagnóstico y revisión inicial</h3>
+              <p class="text-sm md:text-[15px] text-jc-muted leading-relaxed max-w-lg">Revisamos tu oferta, canales, captación, proceso comercial actual y puntos de fuga del proyecto.</p>
+            </div>
+          </div>
+          <div class="tl-item fade-up">
+            <div class="tl-dot"></div>
+            <div>
+              <div class="tl-tag">Día 1–5</div>
+              <h3 class="font-display text-lg font-bold mb-1.5">Diseño de la estructura de ventas</h3>
+              <p class="text-sm md:text-[15px] text-jc-muted leading-relaxed max-w-lg">Arquitectura del CRM, automatizaciones e integraciones adaptadas a tu proyecto y equipo.</p>
+            </div>
+          </div>
+          <div class="tl-item fade-up">
+            <div class="tl-dot"></div>
+            <div>
+              <div class="tl-tag">Día 5–14</div>
+              <h3 class="font-display text-lg font-bold mb-1.5">Implementación técnica</h3>
+              <p class="text-sm md:text-[15px] text-jc-muted leading-relaxed max-w-lg">Configuramos el CRM, conectamos WhatsApp, instalamos el agente de IA y dejamos las automatizaciones corriendo.</p>
+            </div>
+          </div>
+          <div class="tl-item fade-up">
+            <div class="tl-dot"></div>
+            <div>
+              <div class="tl-tag">Día 14–21</div>
+              <h3 class="font-display text-lg font-bold mb-1.5">Formación y entrega</h3>
+              <p class="text-sm md:text-[15px] text-jc-muted leading-relaxed max-w-lg">Formamos a tu equipo comercial en cómo revisar leads, mover oportunidades y operar el pipeline.</p>
+            </div>
+          </div>
+          <div class="tl-item done fade-up">
+            <div class="tl-dot"></div>
+            <div>
+              <div class="tl-tag">3 meses siguientes</div>
+              <h3 class="font-display text-lg font-bold mb-1.5">Soporte post-instalación</h3>
+              <p class="text-sm md:text-[15px] text-jc-muted leading-relaxed max-w-lg">Ajustes, correcciones y acompañamiento operativo. No te dejamos solo después de la entrega.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 7. GARANTÍA ============ -->
+    <section class="force-full-width relative py-20 md:py-24 border-t border-jc-border/30 bg-grid">
+      <div class="max-w-3xl mx-auto px-6 text-center fade-up">
+        <div class="shield float-slow">
+          <svg width="27" height="27" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/><path d="m9 12 2 2 4-4"/></svg>
+        </div>
+        <span class="eyebrow uppercase tracking-[0.3em] text-[11px] md:text-xs text-jc-primary/90 font-medium">
+          Garantía
+        </span>
+        <h2 class="mt-5 font-serif font-normal text-2xl sm:text-3xl md:text-[2.4rem] leading-[1.12] tracking-tight max-w-2xl mx-auto text-balance">
+          Si al <span class="hl">día 21</span> no está operativo, seguimos sin costo adicional.
+        </h2>
+        <p class="mt-5 text-[11px] md:text-xs uppercase tracking-[0.14em] text-jc-muted/80">
+          No garantizamos ingresos específicos · Garantizamos sistema operativo
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ 8. PLAZAS LIMITADAS ============ -->
+    <section id="para-quien" class="force-full-width relative py-20 md:py-28 border-t border-jc-border/30 bg-gradient-to-b from-jc-bg to-[#050811]">
+      <div class="max-w-5xl mx-auto px-6">
+        <div class="text-center mb-14 md:mb-16 fade-up">
+          <span class="eyebrow uppercase tracking-[0.3em] text-[11px] md:text-xs text-jc-primary/90 font-medium">
+            Plazas limitadas
+          </span>
+          <h2 class="mt-5 font-serif font-normal text-3xl sm:text-4xl md:text-[2.75rem] leading-[1.1] tracking-tight max-w-2xl mx-auto text-balance">
+            Trabajamos con <span class="hl">plazas limitadas</span>.
+          </h2>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-5 md:gap-6 fade-up">
+          <div class="fit-card yes">
+            <h3 class="font-display text-lg font-bold mb-5 flex items-center gap-2.5 text-[#7db2ff]">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              Es para ti si...
+            </h3>
+            <ul>
+              <li>Eres desarrolladora, constructora, comercializadora, inmobiliaria o agente inmobiliario con proyecto o cartera activa.</li>
+              <li>Ya inviertes en pauta o quieres que nosotros la gestionemos por ti.</li>
+              <li>Tienes equipo comercial, aunque sea pequeño.</li>
+              <li>Sientes que tu proceso de ventas es un caos, tengas o no demanda hoy.</li>
+              <li>Quieres ordenar tu operación y escalar sin depender solo de ti.</li>
+            </ul>
+          </div>
+          <div class="fit-card no">
+            <h3 class="font-display text-lg font-bold mb-5 flex items-center gap-2.5 text-[#f87171]">
+              <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+              No es para ti si...
+            </h3>
+            <ul>
+              <li>Vendes una sola propiedad personal o no tienes proyecto activo.</li>
+              <li>No tienes equipo comercial ni piensas operar el sistema.</li>
+              <li>Buscas leads baratos sin arreglar tu proceso de seguimiento.</li>
+              <li>Buscas garantía de ventas específicas, no de sistema operativo.</li>
+            </ul>
+          </div>
+        </div>
+        <p class="text-center mt-10 text-sm md:text-[15px] text-jc-muted/70 italic fade-up">
+          La consultoría inicial sirve para revisar si tiene sentido trabajar juntos.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ 9. FAQ ============ -->
+    <section id="faq" class="force-full-width relative py-20 md:py-28 border-t border-jc-border/30 bg-grid">
+      <div class="max-w-3xl mx-auto px-6">
+        <div class="text-center mb-12 md:mb-16 fade-up">
+          <span class="eyebrow uppercase tracking-[0.3em] text-[11px] md:text-xs text-jc-primary/90 font-medium">
+            Preguntas frecuentes
+          </span>
+          <h2 class="mt-5 font-serif font-normal text-3xl sm:text-4xl md:text-[2.75rem] leading-[1.1] tracking-tight text-balance">
+            <span class="hl">Resolvemos</span> tus dudas.
+          </h2>
+        </div>
+
+        <div class="faq fade-up">
+          <div class="faq-item">
+            <div class="faq-q"><span>¿Ustedes también gestionan la captación de leads (anuncios)?</span><span class="plus">+</span></div>
+            <div class="faq-a"><p>Sí. Gestionamos tus campañas de captación (Meta Ads) y te instalamos todo el sistema de ventas — CRM, calificación con IA y seguimiento automático — para que no tengas que coordinar dos proveedores distintos.</p></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q"><span>¿Y si mi equipo no sabe usar un CRM?</span><span class="plus">+</span></div>
+            <div class="faq-a"><p>Formamos a ti y a tu equipo comercial. No te dejamos con un sistema instalado que nadie sabe operar.</p></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q"><span>¿En cuánto tiempo está listo?</span><span class="plus">+</span></div>
+            <div class="faq-a"><p>Entre 14 y 21 días, con garantía: si no está operativo, seguimos trabajando sin costo adicional.</p></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q"><span>¿Sirve si vendo varios proyectos al mismo tiempo?</span><span class="plus">+</span></div>
+            <div class="faq-a"><p>Sí, el CRM organiza el pipeline por proyecto, con etapas y seguimiento independientes.</p></div>
+          </div>
+          <div class="faq-item">
+            <div class="faq-q"><span>¿Me garantizan ventas?</span><span class="plus">+</span></div>
+            <div class="faq-a"><p>No garantizamos ingresos específicos — garantizamos que el sistema quede instalado y operativo.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 10. CTA FINAL ============ -->
+    <section id="agendar" class="force-full-width relative pt-24 md:pt-32 pb-16 md:pb-20 border-t border-jc-border/30 bg-grid overflow-hidden">
+      <div class="hero-orb opacity-60"></div>
+      <div class="relative max-w-3xl mx-auto px-6 text-center z-10 fade-up">
+        <span class="eyebrow uppercase tracking-[0.3em] text-[11px] md:text-xs text-jc-primary/90 font-medium">
+          Siguiente paso
+        </span>
+        <h2 class="mt-5 font-serif font-normal text-3xl sm:text-4xl md:text-[3rem] leading-[1.08] tracking-tight text-balance">
+          Agenda tu <span class="hl">diagnóstico gratuito</span> de 20 minutos.
+        </h2>
+        <p class="mt-6 text-base md:text-lg text-jc-muted/90 max-w-xl mx-auto leading-relaxed text-balance">
+          Revisamos tu embudo actual y te decimos, sin compromiso, dónde se están perdiendo tus ventas.
+        </p>
+        <div class="glow-divider max-w-md mx-auto my-10 md:my-12 rounded-full"></div>
+        <!-- TODO: reemplazar href="#" por la URL real del calendario/booking de GHL antes de publicar -->
+        <a href="#" class="cta-button cta-pulse inline-flex items-center gap-3 text-white font-semibold text-base md:text-lg px-10 py-5 md:px-12 md:py-6 rounded-full">
+          <span>Agenda Consultoría Gratuita</span>
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <p class="mt-4 text-[11px] md:text-xs uppercase tracking-[0.22em] text-jc-muted">
+          📄 + Incluye diagnóstico de tu proyecto inmobiliario (PDF)
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="force-full-width border-t border-jc-border/30 py-10">
+      <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4 text-[11px] md:text-xs text-jc-muted/70">
+        <div class="flex items-center gap-3">
+          <img src="https://vibe.filesafe.space/1779853814963839930/attachments/5498cf53-d1d5-4dc8-ae73-977545f788d3.png" alt="" class="h-5 w-5 rounded" />
+          <span class="font-display tracking-[0.22em]">JOINSCLEE INMOBILIARIO</span>
+          <span class="hidden sm:inline">· Sistema CLEE Inmobiliario</span>
+        </div>
+        <p class="text-jc-muted/50">Una rama de JoinsClee · Estrategia, sistemas y automatización con IA</p>
+      </div>
+    </footer>
+
+  </main>
+
+  <script>
+    // Scroll fade-up
+    (function () {
+      if (!('IntersectionObserver' in window)) {
+        document.querySelectorAll('.fade-up').forEach(function (el) { el.classList.add('is-visible'); });
+        return;
+      }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) { entry.target.classList.add('is-visible'); io.unobserve(entry.target); }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -80px 0px' });
+      document.querySelectorAll('.fade-up').forEach(function (el) { io.observe(el); });
+    })();
+
+    // Hero ring → 100% verde
+    (function () {
+      var ringFg = document.getElementById('ringFg');
+      var ringNum = document.getElementById('ringNum');
+      var panel = document.querySelector('.hero-panel');
+      if (!ringFg || !ringNum || !panel) return;
+      var done = false;
+      var ringIo = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting && !done) {
+            done = true;
+            ringFg.style.strokeDashoffset = 0;
+            ringNum.style.color = '#4ade80';
+            var start = null;
+            function step(ts) {
+              if (!start) start = ts;
+              var p = Math.min((ts - start) / 1600, 1);
+              ringNum.textContent = Math.round(p * 100) + '%';
+              if (p < 1) requestAnimationFrame(step);
+            }
+            requestAnimationFrame(step);
+          }
+        });
+      }, { threshold: 0.35 });
+      ringIo.observe(panel);
+    })();
+
+    // System diagram (llave en mano): activar al entrar en viewport
+    (function () {
+      var wrap = document.querySelector('.system-diagram-wrap');
+      if (!wrap) return;
+      if (!('IntersectionObserver' in window)) { wrap.classList.add('diagram-active'); return; }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) { wrap.classList.add('diagram-active'); io.unobserve(wrap); } });
+      }, { threshold: 0.15 });
+      io.observe(wrap);
+    })();
+
+    // Embudo animado (problema): activar al entrar en viewport
+    (function () {
+      var funnel = document.querySelector('.funnel-svg');
+      if (!funnel) return;
+      var wrap = funnel.closest('.funnel-wrap');
+      if (!wrap) return;
+      if (!('IntersectionObserver' in window)) { wrap.classList.add('funnel-active'); return; }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) { wrap.classList.add('funnel-active'); io.unobserve(wrap); } });
+      }, { threshold: 0.3 });
+      io.observe(wrap);
+    })();
+
+    // FAQ acordeón (accesible: teclado + ARIA)
+    (function () {
+      document.querySelectorAll('.faq-item').forEach(function (item, i) {
+        var q = item.querySelector('.faq-q');
+        var a = item.querySelector('.faq-a');
+        a.id = a.id || ('faq-a-' + i);
+        q.setAttribute('role', 'button');
+        q.setAttribute('tabindex', '0');
+        q.setAttribute('aria-expanded', 'false');
+        q.setAttribute('aria-controls', a.id);
+        function toggle() {
+          var isOpen = item.classList.contains('open');
+          document.querySelectorAll('.faq-item.open').forEach(function (o) {
+            o.classList.remove('open');
+            o.querySelector('.faq-a').style.maxHeight = null;
+            o.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+          });
+          if (!isOpen) {
+            item.classList.add('open');
+            a.style.maxHeight = a.scrollHeight + 'px';
+            q.setAttribute('aria-expanded', 'true');
+          }
+        }
+        q.addEventListener('click', toggle);
+        q.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); }
+        });
+      });
+    })();
+  </script>
+
+</body>
+
+</html>

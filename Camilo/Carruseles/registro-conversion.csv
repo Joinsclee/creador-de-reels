@@ -1,0 +1,10 @@
+fecha,slug,modo,historia,keyword_cta,reach,likes,comentarios,saves,shares,dm_keyword,notas
+2026-07-08,alberta-50-agentes,SEÑAL,Alberta: ~50 agentes Claude auditan gobierno (466M líneas/20h),AGENTES,,,,,,,validación pipeline — primer carrusel del agente
+2026-07-08,2026-07-08-claude-code-papel,PAPEL,Claude Code (Anthropic) es el agente de programación en term,CODE,,,,,,,showcase 6 modos
+2026-07-08,2026-07-08-claude-escribe-codigo-bloque,BLOQUE,"En ""The Making of Claude Code"" (Anthropic, 6 jul 2026) se re",CÓDIGO,,,,,,,showcase 6 modos
+2026-07-08,2026-07-08-claude-science-cine,CINE,"Anthropic presentó Claude Science (jul 2026), un workbench d",CIENCIA,,,,,,,showcase 6 modos
+2026-07-08,prompt-agentes-silencio,SILENCIO,"Inspirado en el caso Alberta (Anthropic, 6 jul 2026): ~50 ag",PARALELO,,,,,,,showcase 6 modos
+2026-07-08,2026-07-08-sonnet5-mascota,MASCOTA,"Anthropic lanzó Claude Sonnet 5 (30 jun 2026), ""el Sonnet má",SONNET,,,,,,,showcase 6 modos
+2026-07-08,gpt56-publico-senal,SEÑAL,OpenAI liberó GPT-5.6 (Sol/Terra/Luna) al público (anuncio 8 jul); 750 tok/s en Cerebras; mismo día Grok 4.5,SOL,,,,,,,fresco no-Anthropic para diversificar el feed · ángulo noticia+velocidad
+2026-07-08,modelo-correcto-bloque,BLOQUE,"El modelo correcto, no el más caro: Luna $1 (84,3%) supera a Terra $2,50 (82,5%) en Terminal-Bench 2.1; guía de decisión",MODELOS,,,,,,,ángulo contrarian/decisión del mismo evento GPT-5.6 · keyword distinta
+2026-07-08,ia-local-gratis-papel,PAPEL,"Ola open-weight 2026: corre IA de frontera GRATIS en tu máquina con Ollama (GLM-5.2 MIT · 62,1 SWE-bench Pro · 1M tokens · #1 open-weight AA; Qwen 3 Apache 2.0; Gemma 3 27B en 16GB; Phi-4). Guía 3 pasos + local vs nube",LOCAL,,,,,,,how-to open-source · distinto a los 8 (ni Claude/GPT ni noticia dura) · PAPEL a 1 post equilibra A/B vs SEÑAL/BLOQUE (2)

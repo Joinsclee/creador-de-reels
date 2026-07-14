@@ -1,0 +1,85 @@
+[
+ {
+  "kind": "portada",
+  "chip": "[ NOTICIA ]",
+  "titular_lineas": [
+   "50 AGENTES",
+   "AUDITARON UN",
+   "GOBIERNO ENTERO"
+  ],
+  "palabra_italic": "entero",
+  "cuerpo": "El gobierno de Alberta puso ~50 agentes de Claude a revisar sus sistemas en paralelo. Lo que a un equipo humano le tomaría años, pasó en un día.",
+  "ring_valor": "20h",
+  "ring_label": "LO QUE TOMABA 6,5 AÑOS",
+  "microlabel": "ANTHROPIC · CASO GOBIERNO DE ALBERTA"
+ },
+ {
+  "kind": "dato",
+  "bignum": "466M",
+  "cuerpo": "líneas de código escaneadas en 20 horas por ~50 agentes en paralelo. El método tradicional habría tardado unos 6,5 años.",
+  "microlabel": "FUENTE: ANTHROPIC · CASO ALBERTA · JUL 2026"
+ },
+ {
+  "kind": "terminal",
+  "titular_lineas": [
+   "466 MILLONES",
+   "DE LÍNEAS, 20H"
+  ],
+  "terminal_titulo": "gov-alberta — auditoría con claude code",
+  "terminal_lineas": [
+   "gov@alberta ~ % claude audit --agents 50 --parallel",
+   "▸ alcance: 3.400 repos · 1.280 apps · 27 ministerios",
+   "▸ escaneando 466.000.000 de líneas…",
+   "✓ vulnerabilidades citadas con archivo:línea exactos",
+   "✓ parches + tests generados para revisión humana",
+   ">> 466M líneas auditadas en 20h — no en 6,5 años"
+  ],
+  "microlabel": "PARCHES REVISADOS Y APROBADOS POR INGENIEROS HUMANOS"
+ },
+ {
+  "kind": "significado",
+  "titular_lineas": [
+   "QUÉ SIGNIFICA",
+   "PARA TI"
+  ],
+  "items": [
+   "PARALELO: 1 agente es un asistente; 50 en paralelo colapsan semanas de trabajo en horas.",
+   "LEGADO: ese código viejo que nadie quiere tocar hoy se puede auditar y modernizar.",
+   "TÚ APRUEBAS: la IA propone los parches, el humano decide. Nada se despliega solo."
+  ]
+ },
+ {
+  "kind": "comparacion",
+  "chip": "[ ANTES → AHORA ]",
+  "titular_lineas": [
+   "DE AÑOS",
+   "A HORAS"
+  ],
+  "antes": "6,5 años y un ejército de ingenieros para revisar el código. Un portal en Java: 5 meses solo para construirlo.",
+  "ahora": "20 horas con ~50 agentes en paralelo. Ese mismo portal de 25 años, modernizado en 4-5 días.",
+  "microlabel": "MÉTODO TRADICIONAL VS. AGENTES EN PARALELO"
+ },
+ {
+  "kind": "dato",
+  "bignum": "4-5 días",
+  "cuerpo": "modernizaron un portal de subsidios en Java de 25 años. Construirlo la primera vez, en su día, tomó 5 meses.",
+  "microlabel": "PORTAL LEGADO · CASO GOBIERNO DE ALBERTA"
+ },
+ {
+  "kind": "cita",
+  "cita": "50 agentes en paralelo no reemplazan tu criterio: lo multiplican.",
+  "microlabel": "EL PATRÓN: IA PROPONE · HUMANO APRUEBA"
+ },
+ {
+  "kind": "cta",
+  "chip": "[ TU TURNO ]",
+  "titular_lineas": [
+   "CORRE 50 AGENTES",
+   "EN PARALELO"
+  ],
+  "instruccion": "Comenta AGENTES y te mando el paso a paso para lanzar tu primer escuadrón de agentes en paralelo.",
+  "keyword": "AGENTES",
+  "beneficio": "De tareas que te toman semanas a resultados en una sola tarde.",
+  "microlabel": "@camilo · IA & AGENTES"
+ }
+]

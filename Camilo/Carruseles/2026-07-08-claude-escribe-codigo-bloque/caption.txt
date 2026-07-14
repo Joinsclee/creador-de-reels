@@ -1,0 +1,13 @@
+Hot take: si todavía escribes cada línea de código a mano, ya vas tarde.
+
+En "The Making of Claude Code" (Anthropic, 6 jul 2026) lo confirmaron: la MAYORÍA del software dentro de Anthropic —incluido el propio Claude Code— ya lo escribe Claude. Y los ingresos de Claude Code se multiplicaron 5,5x hacia julio.
+
+El cambio no es "pedirle cosas a la IA". Es dejar de teclear y empezar a DIRIGIR: describes el objetivo y el agente construye la mayoría del código por ti. Igual que lo hacen dentro de Anthropic.
+
+No necesitas ser ingeniero. Necesitas aprender a delegar en Claude.
+
+Comenta CÓDIGO y te envío mi setup para empezar a construir con IA hoy.
+
+Fuente: anthropic.com/features/making-of-claude-code
+
+#InteligenciaArtificial #ClaudeCode #AgentesIA #Anthropic #IAparaTodos

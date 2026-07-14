@@ -1,0 +1,12 @@
+{
+ "fecha": "2026-07-08",
+ "slug": "gpt56-publico-senal",
+ "modo": "SEÑAL",
+ "historia": "OpenAI liberó GPT-5.6 (Sol, Terra, Luna) al público (anuncio 8 jul / público 10 jul 2026); mismo día se hizo público Grok 4.5. GPT-5.6 Sol corre hasta 750 tokens/seg en Cerebras.",
+ "fuente": "https://openai.com/index/previewing-gpt-5-6-sol/",
+ "keyword_cta": "SOL",
+ "slides": 8,
+ "tipo_contenido": "noticia dura / dato",
+ "modo_justificacion": "Noticia dura con dato mostrable (750 tok/s) → mapa SEÑAL/CINE; balance empatado (1 c/u), SEÑAL data-driven es el ajuste natural y de menor riesgo (contador glow para el número; CINE exigiría hero generado).",
+ "notas": "Historia fresca no-Anthropic para diversificar el feed (los 6 previos eran Claude). Ángulo: la noticia + velocidad/precio."
+}

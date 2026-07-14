@@ -1,0 +1,86 @@
+[
+ {
+  "kind": "portada",
+  "chip": "[ ACABA DE PASAR ]",
+  "titular_lineas": [
+   "OPENAI ABRIÓ",
+   "GPT-5.6 A TODO",
+   "EL MUNDO"
+  ],
+  "palabra_italic": "mundo",
+  "cuerpo": "Tras semanas bloqueado por el gobierno de EE.UU., OpenAI liberó GPT-5.6 (Sol, Terra y Luna) al público. Y no llegó solo: el mismo día salió Grok 4.5.",
+  "ring_valor": "750",
+  "ring_label": "TOKENS/SEG EN CEREBRAS",
+  "microlabel": "OPENAI · ANUNCIO 8 JUL · PÚBLICO 10 JUL 2026"
+ },
+ {
+  "kind": "dato",
+  "bignum": "3",
+  "cuerpo": "laboratorios tienen a la vez su mejor modelo abierto al público: OpenAI (GPT-5.6), xAI (Grok 4.5) y Anthropic (Claude). Primera vez en la historia.",
+  "microlabel": "OPENAI + XAI PÚBLICOS EL 8-9 JUL · ANTHROPIC YA LO ESTABA"
+ },
+ {
+  "kind": "dato",
+  "bignum": "750/s",
+  "cuerpo": "tokens por segundo alcanza GPT-5.6 Sol corriendo en chips Cerebras: unas 15× la velocidad de una GPU típica, según los primeros reportes. Respuesta casi en tiempo real.",
+  "microlabel": "FUENTE: OPENAI · CEREBRAS · ~15× VÍA REPORTES"
+ },
+ {
+  "kind": "significado",
+  "titular_lineas": [
+   "CUÁL USAR,",
+   "CUÁNTO CUESTA"
+  ],
+  "palabra_italic": "cuesta",
+  "items": [
+   "SOL: $5 in · $30 out (por 1M tok). El más potente: bio, química y ciberseguridad.",
+   "TERRA: $2,50 · $15. Equilibrado, como GPT-5.5 pero más barato.",
+   "LUNA: $1 · $6. El más económico. Alto volumen y tiempo real."
+  ]
+ },
+ {
+  "kind": "terminal",
+  "titular_lineas": [
+   "ASÍ LO",
+   "LLAMAS TÚ"
+  ],
+  "palabra_italic": "llamas",
+  "terminal_titulo": "camilo@mac — llamar a gpt-5.6 desde hoy",
+  "terminal_lineas": [
+   "camilo@mac ~ % pip install --upgrade openai",
+   "▸ export OPENAI_API_KEY=sk-...",
+   "▸ client.responses.create(model=\"gpt-5.6-sol\", …)",
+   "✓ 3 modelos: sol · terra · luna — eliges por costo",
+   ">> corre en Cerebras hasta 750 tokens/seg"
+  ],
+  "microlabel": "GUÁRDALO: ASÍ EMPIEZAS CON GPT-5.6 POR API"
+ },
+ {
+  "kind": "comparacion",
+  "chip": "[ ANTES → AHORA ]",
+  "titular_lineas": [
+   "LO QUE",
+   "CAMBIA HOY"
+  ],
+  "antes": "Esperabas a que un solo laboratorio te diera “el mejor modelo” y pagabas lo que pusieran.",
+  "ahora": "Eliges entre 3 modelos frontera públicos y arrancas desde $1 por millón de tokens.",
+  "microlabel": "TRES LABORATORIOS · MODELOS FRONTERA ABIERTOS A LA VEZ"
+ },
+ {
+  "kind": "cita",
+  "cita": "La pregunta ya no es cuál es el mejor. Es cuál resuelve TU tarea al menor costo.",
+  "microlabel": "GPT-5.6 · JULIO 2026"
+ },
+ {
+  "kind": "cta",
+  "chip": "[ TU TURNO ]",
+  "titular_lineas": [
+   "PRUEBA GPT-5.6",
+   "ESTA SEMANA"
+  ],
+  "instruccion": "Comenta SOL y te mando cómo empezar a usar GPT-5.6 en ChatGPT + el snippet exacto para llamarlo por API.",
+  "keyword": "SOL",
+  "beneficio": "De “no sé cuál usar” a tener los 3 modelos corriendo antes del finde.",
+  "microlabel": "@camilo · IA & AGENTES"
+ }
+]

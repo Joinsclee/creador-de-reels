@@ -1,0 +1,123 @@
+# Atomic Ideas — canonical schema v1
+# Output produced by atomic-idea-extractor skill.
+# Consumed downstream by sfc-package-generator skill.
+# Save to Project Knowledge as: {brand-slug}-atomic-ideas-{pillar-slug}-{YYYY-MM-DD}.yaml
+ 
+# =============================================================================
+# METADATA (always at top)
+# =============================================================================
+metadata:
+  brand_slug: savias                      # must match the brand's voice profile
+  brand_name: SAVIAS
+  voice_profile_version: 1                # which voice profile version was used
+  pillar_video:
+    title: "Por qué tus jabones a veces 'pican' (y la receta no es el problema)"
+    youtube_url: ""                        # optional, if available
+    youtube_id: ""                         # optional
+    duration_minutes: 18
+    transcript_word_count: 2840
+    transcript_language: es-LATAM
+    recorded_at: 2026-05-05               # date the founder recorded
+  extraction:
+    extracted_at: 2026-05-07
+    extracted_by_skill_version: 1
+    total_candidates_considered: 32       # how many candidates before filter
+    total_ideas_delivered: 19             # final count after dedupe + filter
+    filtered_out_for_tabu: 1
+    filtered_out_for_redundancy: 8
+    filtered_out_for_genericity: 4
+  angle_distribution:                     # final distribution
+    dolor: 7
+    noticia: 3
+    premio: 5
+    autoridad: 3
+    transformacion: 1
+  flags:                                   # source-quality observations
+    - "" # leave empty if none, or include flags like:
+    # - transcript_too_short
+    # - transcript_unfocused
+    # - transcript_over_promotional
+    # - transcript_repeats_one_idea
+ 
+# =============================================================================
+# IDEAS (15-25 entries)
+# =============================================================================
+ideas:
+  - id: idea_01
+    idea_text: |
+      El 90% de las jaboneras que aprenden con recetas de YouTube nunca
+      entienden por qué la sosa "quema" o "pica" en su agua local — porque
+      la receta no enseña a calcular el exceso de grasa para condiciones
+      de cada cocina, solo da medidas fijas que asumen un agua que tu
+      región no tiene.
+    angle_primary: dolor
+    angle_secondary: autoridad
+    format_fit:
+      - reel_dolor
+      - carrusel
+      - email
+    pillar_video_quote: "Y la gente me pregunta por qué a veces les pica el jabón..."
+    pillar_video_timestamp: "14:32"
+    voice_anchors_used:
+      - hot_take_03                       # ID from voice profile section_6
+      - anchor_story_02                   # historia de las señoras del primer taller
+      - signature_phrase_01               # "te lo voy a decir como es"
+    specificity_score: 0.85
+    controversy_score: 0.7
+    novelty_score: 0.6
+    composite_priority: 0.74              # (spec*0.4 + novelty*0.4 + contro*0.2)
+    priority_tier: top                    # top | standard | exploratory
+    notes: |
+      Idea fuerte para Lunes Dolor. Se conecta con el ataque "cultura de
+      la receta copiada". Apta también para abrir un carrusel de 9 slides
+      tipo "no es tu culpa, es del sistema".
+ 
+  - id: idea_02
+    idea_text: |
+      La saponificación no es un proceso químico, es una decisión: quién
+      tomó las medidas, qué grasas eligió, con qué criterio. Cuando una
+      formuladora entiende esto, deja de copiar recetas y empieza a
+      diseñar fórmulas propias.
+    angle_primary: autoridad
+    angle_secondary: transformacion
+    format_fit:
+      - reel_premio
+      - carrusel
+      - linkedin_post
+    pillar_video_quote: "La saponificación no es química, es decisión..."
+    pillar_video_timestamp: "07:18"
+    voice_anchors_used:
+      - personal_metaphor_01              # saponificación como metáfora
+      - hot_take_01
+    specificity_score: 0.6
+    controversy_score: 0.5
+    novelty_score: 0.85
+    composite_priority: 0.68
+    priority_tier: top
+    notes: |
+      Reframing del Método EVA. Bueno como Viernes Premio o como tesis
+      central de un video pilar derivado.
+ 
+  # ... (continuar con ideas 03 a N hasta llegar a 15-25)
+  # Se muestran 2 ejemplos completos arriba como referencia de schema.
+  # El skill llena las restantes siguiendo el mismo patrón.
+ 
+# =============================================================================
+# RECOMMENDED PROCESSING ORDER (top 5 priorizadas)
+# =============================================================================
+recommended_processing_order:
+  - idea_01    # alta prioridad — Lunes Dolor próxima semana
+  - idea_05    # Miércoles Noticia
+  - idea_12    # Viernes Premio
+  - idea_02    # autoridad fuerte
+  - idea_07    # transformación con anclaje a historia ancla
+ 
+# =============================================================================
+# NOTES FOR DOWNSTREAM SKILL (sfc-package-generator)
+# =============================================================================
+downstream_notes: |
+  Las ideas con priority_tier:top deberían procesarse primero. Las ideas
+  que comparten anchor_story o signature_phrase pueden ensamblarse en
+  un mismo paquete semanal sin sentirse repetidas. Las ideas con
+  format_fit:[carrusel] tienen densidad suficiente para 8-12 slides;
+  las que son solo [reel_dolor] son mejores como hooks cortos de 30s.

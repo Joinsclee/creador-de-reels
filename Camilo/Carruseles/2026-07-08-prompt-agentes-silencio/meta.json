@@ -1,0 +1,8 @@
+{
+ "fecha": "2026-07-08",
+ "slug": "prompt-agentes-silencio",
+ "modo": "SILENCIO",
+ "historia": "Inspirado en el caso Alberta (Anthropic, 6 jul 2026): ~50 agentes de Claude en paralelo auditaron 466M de líneas de código en 20h (vs ~6,5 años), con revisión humana de cada parche. El aprendizaje accionable: orquestar muchos agentes en paralelo con aprobación humana.",
+ "fuente": "https://www.anthropic.com/news/alberta-government-claude-cybersecurity",
+ "keyword_cta": "PARALELO"
+}

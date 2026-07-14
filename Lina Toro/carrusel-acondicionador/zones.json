@@ -1,0 +1,26 @@
+{
+  "hero-01.png": {
+    "side": "bottom",
+    "frac": 0.45
+  },
+  "hero-02.png": {
+    "side": "top",
+    "frac": 0.45
+  },
+  "hero-04.png": {
+    "side": "left",
+    "frac": 0.55
+  },
+  "hero-05.png": {
+    "side": "right",
+    "frac": 0.55
+  },
+  "hero-06.png": {
+    "side": "left",
+    "frac": 0.55
+  },
+  "hero-09.png": {
+    "side": "top",
+    "frac": 0.45
+  }
+}
